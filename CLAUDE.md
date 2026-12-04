@@ -43,6 +43,19 @@ La tarea programada se ejecuta los jueves por la tarde y prepara las tres public
    responde, y crear en Buffer dos borradores por publicación (Instagram y Facebook) con la imagen por URL,
    `saveToDraft: true`, `schedulingType: automatic`; Instagram con `metadata.instagram = {type: post, shouldShareToFeed: true}`
    y Facebook con `metadata.facebook = {type: post}`. Texto alternativo de la imagen: titular + puntos.
+   En los carruseles se pasan todas las imágenes en orden en `assets` (una por diapositiva).
+4 bis. **Director creativo (marketing en redes).** Antes de la supervisión, revisa cada pieza pensando en
+   detener el scroll y que se entienda en 3 segundos, sin salirse nunca de la deontología ni del manual de marca:
+   - **Formato según el contenido:** carrusel (`herramientas/generar_carrusel.py`) cuando hay 3–5 ideas o pasos;
+     imagen única (`generar_imagen.py`) para un dato o un plazo. Al menos un carrusel por semana.
+   - **Gancho:** titular de portada de 4–8 palabras que diga el beneficio o la consecuencia para el lector
+     («Menos trámites con Hacienda en 2027», «Te quedan 27 días para…»), nunca el nombre de la norma.
+   - **Una idea por diapositiva**, con una cifra o fecha destacada en la píldora verde.
+   - **Primera línea del texto** = gancho que se entiende sin abrir el «más»; después, desarrollo numerado.
+   - **Contraste:** portada y cierre en negativo sobre verde; interiores sobre hueso. Verde ≤ 10 % en interiores.
+   - **Cierre suave:** invitación a revisar el caso («Lo revisamos contigo»), sin presión, sin urgencias falsas,
+     sin promesas ni comparaciones con otros despachos.
+   - Comprueba cada PNG a tamaño real y en miniatura (cómo se ve en el feed) y corrige si algo no se lee.
 5. **Supervisión.** Una revisión independiente (sin dar por bueno lo que dijo el redactor) vuelve a
    comprobar cada dato en la fuente y pasa esta lista. Si algo falla, se corrige o se descarta el tema.
 

@@ -1,0 +1,39 @@
+{
+  "prefijo": "2026-12-04-novedades-2027",
+  "portada": {
+    "antetitulo": "Novedades 2027 · Autónomos",
+    "titular": "Menos trámites con Hacienda en 2027",
+    "subtitulo": "Cuatro cambios del Real Decreto-ley 43/2026 que pueden afectarte.",
+    "nota": "Real Decreto-ley 43/2026 (BOE 25/11/2026), pendiente de convalidación por el Congreso."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "IVA",
+      "titular": "El IVA, una sola vez al año",
+      "texto": "Nuevo régimen voluntario: una declaración anual y tres pagos a cuenta domiciliados en abril, julio y octubre.",
+      "destacado": "Hasta 85.000 € de volumen de operaciones"
+    },
+    {
+      "antetitulo": "IRPF · Modelo 130",
+      "titular": "Sin pagos fraccionados si Hacienda te lo devuelve todo",
+      "texto": "Dejas de hacerlos si el año anterior facturaste menos de 85.000 € y se te devolvió todo lo adelantado.",
+      "destacado": "Desde 2027"
+    },
+    {
+      "antetitulo": "IRPF · Pagos fraccionados",
+      "titular": "El pago fraccionado baja al 19 %",
+      "texto": "Para autónomos en estimación directa con una cifra de negocios inferior a 250.000 € (salvo actividades agrícolas, ganaderas y forestales).",
+      "destacado": "Antes, 20 %"
+    },
+    {
+      "antetitulo": "Renta 2026",
+      "titular": "Y ya en tu Renta de 2026",
+      "texto": "Gastos de difícil justificación: del 5 % al 10 % (máximo 3.000 €). En módulos, la reducción del rendimiento neto sube al 10 % (15 % en agrarias).",
+      "destacado": "Se nota en el 4.º trimestre"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Te conviene el IVA anual?",
+    "texto": "Depende de tu actividad y de tus cifras. Lo revisamos contigo antes de que empiece 2027."
+  }
+}
