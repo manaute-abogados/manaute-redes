@@ -1,0 +1,50 @@
+{
+  "prefijo": "2026-12-04-sentencias-noviembre",
+  "portada": {
+    "antetitulo": "Jurisprudencia · Noviembre 2026",
+    "titular": "5 sentencias que empresas y trabajadores deben conocer",
+    "subtitulo": "Despidos, bajas, ausencias e Inspección: lo que han dicho los tribunales.",
+    "nota": "Resumen divulgativo de resoluciones difundidas en noviembre de 2026. Cada caso depende de sus circunstancias."
+  },
+  "diapositivas": [
+    {
+      "tribunal": "Tribunal Supremo · 17/11/2026",
+      "pregunta": "¿Se puede despedir por acoso sexual si la causa penal se archivó?",
+      "respuesta": "Sí.",
+      "texto": "El archivo provisional por falta de pruebas no vincula al juez laboral: si da por acreditada la conducta, el despido es procedente.",
+      "clave": "Despido disciplinario"
+    },
+    {
+      "tribunal": "Tribunal Supremo · 10/11/2026",
+      "pregunta": "¿El complemento de baja del convenio se cobra después de 545 días?",
+      "respuesta": "Sí.",
+      "texto": "Si el convenio no le pone límite temporal, el complemento se abona hasta el final de la incapacidad temporal.",
+      "clave": "Revisa tu convenio"
+    },
+    {
+      "tribunal": "Tribunal Supremo · Noviembre 2026",
+      "pregunta": "¿Es accidente de trabajo la baja por ansiedad tras ser agredido por un compañero?",
+      "respuesta": "Sí.",
+      "texto": "El Supremo inadmite el recurso de la empresa y deja firme la sentencia que relacionó la ansiedad con la agresión en el trabajo.",
+      "clave": "Accidente de trabajo"
+    },
+    {
+      "tribunal": "TSJ de Cataluña · Noviembre 2026",
+      "pregunta": "¿Es injustificado faltar al trabajo por la eutanasia urgente de tu mascota?",
+      "respuesta": "No.",
+      "texto": "Fue una ausencia justificada por razones humanitarias y el despido, improcedente. Ojo: no existe un permiso retribuido para este caso.",
+      "clave": "Despido improcedente"
+    },
+    {
+      "tribunal": "Tribunal Supremo · 06/10/2026",
+      "pregunta": "¿Puede Inspección sumar los trabajadores de varias actas para subir la sanción?",
+      "respuesta": "Sí.",
+      "texto": "Si las infracciones salen de una misma actuación inspectora (en este caso, falsos autónomos), se suman los afectados para aplicar el recargo.",
+      "clave": "Falsos autónomos"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Te afecta alguna de estas sentencias?",
+    "texto": "Cada caso depende de sus circunstancias. Si tienes dudas, como empresa o como trabajador, lo revisamos contigo."
+  }
+}

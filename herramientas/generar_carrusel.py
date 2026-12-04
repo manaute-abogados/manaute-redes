@@ -130,6 +130,45 @@ def interior(p, i, n):
     return im
 
 
+def pregunta(p, i, n):
+    """Diapositiva pregunta-respuesta (ideal para sentencias): tribunal y fecha, pregunta, respuesta grande, explicación y clave."""
+    im = Image.new('RGBA', (W, H), HUESO + (255,)); d = ImageDraw.Draw(im)
+    fn = ImageFont.truetype(IN5, 24)
+    escribir(d, M, 150, p['tribunal'].upper(), fn, VERDE, 0.18)
+    cont = f'{i:02d} / {n - 2:02d}'
+    escribir(d, W - M - ancho(d, cont, fn, 0.1), 150, cont, fn, ARENA, 0.1)
+    d.line([(M, 180), (W - M, 180)], fill=(205, 196, 184), width=2)
+    y0 = p.get('_y0', 200)
+    y = bloque_titular(d, p['pregunta'], M, y0, W - 2 * M, TINTA, (78, 72, 66, 60), max_lineas=4)
+    fr = ImageFont.truetype(CG5, 190)
+    y += 200
+    escribir(d, M - 6, y, p['respuesta'], fr, VERDE)
+    y += 24
+    fb = ImageFont.truetype(IN4, 37)
+    for l in partir(d, p['texto'], fb, W - 2 * M):
+        y += 56
+        escribir(d, M, y, l, fb, GRAFITO)
+    if p.get('clave'):
+        fh = ImageFont.truetype(IN5, 34)
+        tw = ancho(d, p['clave'], fh, 0.01)
+        y += 50
+        d.rounded_rectangle([M, y, M + tw + 56, y + 74], radius=37, fill=VERDE)
+        escribir(d, M + 28, y + 49, p['clave'], fh, HUESO, 0.01)
+        y += 74
+    if '_y0' not in p:
+        # segunda pasada: centrar el bloque verticalmente entre la cabecera y el pie
+        hueco = 1190 - y
+        if hueco > 0:
+            q = dict(p, _y0=200 + int(hueco * 0.45))
+            return pregunta(q, i, n)
+    if y > 1200:
+        print(f"AVISO: diapositiva {i} con demasiado texto (y={y}); acórtala.")
+    puntos_progreso(d, i, n, VERDE, (205, 196, 184))
+    fm = ImageFont.truetype(IN5, 20)
+    escribir(d, W - M - ancho(d, 'MANAUTE', fm, 0.2), 1270, 'MANAUTE', fm, ARENA, 0.2)
+    return im
+
+
 def cierre(p, n):
     im = Image.new('RGBA', (W, H), VERDE + (255,)); d = ImageDraw.Draw(im)
     y = bloque_titular(d, p['titular'], M, 260, W - 2 * M, HUESO, (104, 96, 88, 80))
@@ -151,7 +190,7 @@ if __name__ == '__main__':
     carpeta = os.path.dirname(os.path.abspath(ruta))
     c = json.load(open(ruta, encoding='utf-8'))
     n = len(c['diapositivas']) + 2
-    imgs = [portada(c['portada'], n)] + [interior(s, k + 1, n) for k, s in enumerate(c['diapositivas'])] + [cierre(c['cierre'], n)]
+    imgs = [portada(c['portada'], n)] + [(pregunta(s, k + 1, n) if 'pregunta' in s else interior(s, k + 1, n)) for k, s in enumerate(c['diapositivas'])] + [cierre(c['cierre'], n)]
     for k, im in enumerate(imgs, 1):
         out = os.path.join(carpeta, f"{c['prefijo']}-{k}.png")
         im.convert('RGB').save(out, optimize=True)
