@@ -1,0 +1,44 @@
+{
+  "prefijo": "2026-12-04-complemento-it-545-dias",
+  "portada": {
+    "antetitulo": "Jurisprudencia · Tribunal Supremo",
+    "titular": "El complemento de baja no caduca a los 545 días",
+    "subtitulo": "El Supremo aclara hasta cuándo se paga la mejora de IT del convenio.",
+    "nota": "STS 857/2026, de 10 de noviembre (rec. 248/2025). Resumen divulgativo: cada convenio debe revisarse."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "El caso",
+      "titular": "Un convenio que pagaba el 100 % desde el día uno",
+      "texto": "Sin fecha final. La empresa lo cortó a los 545 días, cuando dejan de emitirse partes de confirmación.",
+      "destacado": "Corte a los 545 días"
+    },
+    {
+      "antetitulo": "Lo que dice el Supremo",
+      "titular": "Si el convenio no pone límite, no hay límite",
+      "texto": "El parte de baja solo acredita que hay incapacidad temporal; no fija cuánto dura el complemento. La empresa no puede añadir un tope que el convenio no recoge.",
+      "destacado": "Hasta el final de la IT"
+    },
+    {
+      "antetitulo": "Hasta cuándo",
+      "titular": "También mientras se decide la incapacidad permanente",
+      "texto": "El complemento sigue durante el periodo de calificación y, si el INSS demora su decisión, durante esa demora.",
+      "destacado": "Máximo, 730 días de IT"
+    },
+    {
+      "antetitulo": "¿Y la cotización?",
+      "titular": "Eso no lo resuelve el juez de lo social",
+      "texto": "El Supremo anula lo que dijo la Audiencia Nacional sobre cotizar por el complemento tras los 545 días: le corresponde a la jurisdicción contencioso-administrativa.",
+      "destacado": "Cuestión pendiente"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Qué dice tu convenio?",
+    "texto": "Como empresa o como trabajador, conviene comprobar si el complemento de baja tiene un límite temporal. Lo revisamos contigo."
+  },
+  "estado": "publicada el 04/12/2026 (aprobada por Miguel)",
+  "fuentes_url": [
+    "https://www.laboral-social.com/complemento-IT-previsto-convenio-colectivo-sin-limitacion-temporal-supremo-avala-se-mantenga-mas-alla-545-dias-atribuye-jurisdiccion-contencioso-administrativa-litigios-cotizacion-ese-periodo",
+    "https://www.oulegoabogados.com/blog/2026/11/30/complemento-incapacidad-temporal-545-dias/"
+  ]
+}
