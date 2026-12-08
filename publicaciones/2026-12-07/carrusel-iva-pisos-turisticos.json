@@ -1,0 +1,63 @@
+{
+  "prefijo": "2026-12-08-iva-pisos-turisticos",
+  "portada": {
+    "antetitulo": "Fiscal · Alquiler turístico",
+    "titular": "Tu piso turístico ya cobra IVA",
+    "subtitulo": "Desde el 1 de diciembre, en estancias de 30 noches o menos.",
+    "nota": "Real Decreto-ley 29/2026, convalidado el 12/11/2026. Península y Baleares; Canarias, Ceuta y Melilla tienen su propio impuesto."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "A quién afecta",
+      "titular": "Pisos amueblados, hasta 30 noches por huésped",
+      "texto": "Aunque solo entregues las llaves y no prestes ningún servicio. Afecta también a los particulares, no solo a las empresas.",
+      "destacado": "IVA del 10 %"
+    },
+    {
+      "antetitulo": "Quién sigue exento",
+      "titular": "Las estancias largas y tu propia casa",
+      "texto": "Si el mismo huésped se queda más de 30 noches sin servicios de hotel, o si alquilas una habitación de la vivienda en la que vives.",
+      "destacado": "31 noches o más: exento"
+    },
+    {
+      "antetitulo": "Ojo con las reservas",
+      "titular": "Manda la fecha del cobro, no la de la reserva",
+      "texto": "Una reserva hecha en noviembre que cobras en diciembre ya lleva IVA. Si hubo señal en noviembre, cada pago se mira por separado.",
+      "destacado": "Cobro en diciembre: con IVA"
+    },
+    {
+      "antetitulo": "Qué tienes que hacer",
+      "titular": "Alta, factura y declaración trimestral",
+      "texto": "Darte de alta en Hacienda con el modelo 036, hacer una factura por cada estancia y presentar el modelo 303 cada trimestre.",
+      "destacado": "Modelos 036 y 303"
+    },
+    {
+      "antetitulo": "La parte buena",
+      "titular": "Ahora puedes deducir el IVA de tus gastos",
+      "texto": "Limpieza, reparaciones, suministros o la comisión de la plataforma, siempre con factura a tu nombre.",
+      "destacado": "IVA soportado deducible"
+    },
+    {
+      "antetitulo": "Primera fecha",
+      "titular": "El primer modelo 303, en enero de 2027",
+      "texto": "Recoge las estancias de diciembre, cuarto trimestre de 2026. Conviene ordenar las facturas desde ya.",
+      "destacado": "Enero de 2027"
+    },
+    {
+      "antetitulo": "En resumen",
+      "titular": "Lo que cambia, en cuatro líneas",
+      "texto": "30 noches o menos: 10 % de IVA. Alta con el modelo 036. Una factura por estancia. Modelo 303 cada trimestre.",
+      "destacado": "Desde el 1 de diciembre"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Tienes un piso turístico?",
+    "texto": "Vemos contigo si te afecta y te ayudamos con el alta y las facturas. Escríbenos por privado."
+  },
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "fuentes_url": [
+    "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/decreto-vivienda-medidas.aspx",
+    "https://periscopiofiscalylegal.pwc.es/?p=21729",
+    "https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/11/iva-alquiler-turistico"
+  ]
+}
