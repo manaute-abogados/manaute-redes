@@ -1,0 +1,74 @@
+{
+  "prefijo": "2026-12-09-incapacidades-novedades",
+  "portada": {
+    "antetitulo": "Seguridad Social · Incapacidades",
+    "titular": "Incapacidades: lo que ha cambiado",
+    "subtitulo": "Seis novedades recientes que afectan a lo que cobras.",
+    "nota": "Bajas: Real Decreto-ley 31/2026, convalidado el 18/11/2026. Sentencias del Tribunal Supremo de 2026 y Ley 2/2025."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "Desde el 1 de diciembre",
+      "titular": "La misma baja puede pagarse menos que en noviembre",
+      "texto": "Cambia la forma de calcular lo que cobras de baja. Y hay más novedades en las incapacidades.",
+      "destacado": "Bajas desde el 1/12/2026"
+    },
+    {
+      "antetitulo": "Baja laboral · Cálculo",
+      "titular": "Tu baja se calcula con otra nómina",
+      "texto": "En las bajas que empiezan desde el 1/12/2026 cuenta la cotización de dos meses antes. Si te han subido el sueldo hace poco, cobrarás menos.",
+      "destacado": "La de dos meses antes"
+    },
+    {
+      "antetitulo": "Baja laboral · Nuevos supuestos",
+      "titular": "Dos bajas nuevas",
+      "texto": "Desde el 1/12/2026 hay bajas especiales por menopausia que impide trabajar y por violencia de género. Ninguna exige días mínimos cotizados.",
+      "destacado": "Sin periodo de cotización"
+    },
+    {
+      "antetitulo": "Tribunal Supremo · Mayo 2026",
+      "titular": "Te dan la razón, pero ¿desde cuándo cobras?",
+      "texto": "Si el INSS te deniega la incapacidad y luego te la reconoce un juez, cobras desde que tus lesiones quedan acreditadas.",
+      "destacado": "Importa la fecha de los informes"
+    },
+    {
+      "antetitulo": "Tribunal Supremo · 26/05/2026",
+      "titular": "Total no es igual a 33 %",
+      "texto": "En los casos anteriores a 2023, una incapacidad total no da por sí sola un 33 % de discapacidad. Son trámites distintos.",
+      "destacado": "STS 498/2026"
+    },
+    {
+      "antetitulo": "Tribunal Supremo · 11/06/2026",
+      "titular": "Lo que pides limita lo que te dan",
+      "texto": "Anuló una incapacidad reconocida por enfermedad común porque solo se había pedido por accidente de trabajo.",
+      "destacado": "Cómo se pide es decisivo"
+    },
+    {
+      "antetitulo": "Contrato de trabajo · Ley 2/2025",
+      "titular": "Ya no hay despido automático",
+      "texto": "La incapacidad permanente ya no pone fin por sí sola al contrato. Si quieres conservarlo, dilo por escrito a la empresa.",
+      "destacado": "10 días naturales"
+    },
+    {
+      "antetitulo": "En resumen",
+      "titular": "Seis cambios, de un vistazo",
+      "texto": "Baja: nómina de dos meses antes. Bajas nuevas por menopausia y violencia de género. Cobras desde que se acreditan las lesiones. Total no es 33 %. Cómo se pide importa. Incapacidad no es despido.",
+      "destacado": "Guárdalo"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Te han denegado, retirado o rebajado una incapacidad?",
+    "texto": "Escríbenos por privado y revisamos tu caso contigo."
+  },
+  "estado": "borrador (texto aprobado por Miguel el 09/12/2026; pendiente de programar)",
+  "fuentes_url": [
+    "https://www.boe.es/boe/dias/2026/10/21/pdfs/BOE-A-2026-21872.pdf",
+    "https://laadministracionaldia.inap.es/noticia.asp?id=1271259",
+    "https://www.bolsamania.com/noticias_print/ultimas/economia--el-ts-fija-el-inicio-de-los-efectos-economicos-de-la-incapacidad-absoluta-cuando-se-acrediten-las-lesiones--22479143.html",
+    "https://www.ecija.com/actualidad-insights/incapacidad-permanente-total-y-discapacidad-del-33/",
+    "https://www.cuestioneslaborales.es/jurisprudencia/sts-2026-06-11-congruencia-contingencia-incapacidad-accidente/",
+    "https://www.boe.es/boe/dias/2025/04/30/pdfs/BOE-A-2025-8567.pdf"
+  ],
+  "texto_instagram": "Desde el 1 de diciembre, las bajas se calculan de otra forma. Y no es el único cambio.\n\nEn 2026 han cambiado varias cosas en las bajas y en las pensiones de incapacidad: hay nuevas reglas de cálculo, dos bajas nuevas y varias sentencias del Tribunal Supremo que afectan a quién cobra, cuánto y desde cuándo.\n\nDesliza para verlas.\n\nSi estás de baja, si el INSS te ha denegado o retirado una incapacidad, o si tu empresa te ha planteado el despido tras una incapacidad, cada detalle cuenta: las fechas, los informes y cómo se pide.\n\n📩 Escríbenos por mensaje privado y revisamos tu caso.\n\nManaute Abogados · Arahal (Sevilla) · 617 432 185\n\n#incapacidadpermanente #bajalaboral #seguridadsocial #Arahal",
+  "texto_facebook": "Desde el 1 de diciembre, las bajas se calculan de otra forma. Y no es el único cambio.\n\nEn 2026 han cambiado varias cosas en las bajas y en las pensiones de incapacidad: hay nuevas reglas de cálculo, dos bajas nuevas y varias sentencias del Tribunal Supremo que afectan a quién cobra, cuánto y desde cuándo.\n\nDesliza para verlas.\n\nSi estás de baja, si el INSS te ha denegado o retirado una incapacidad, o si tu empresa te ha planteado el despido tras una incapacidad, cada detalle cuenta: las fechas, los informes y cómo se pide.\n\n📩 Escríbenos por mensaje privado y revisamos tu caso.\n\nManaute Abogados · Arahal (Sevilla) · 617 432 185\n\nManaute · Abogados y asesores fiscales · Arahal"
+}
