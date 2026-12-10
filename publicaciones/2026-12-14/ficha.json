@@ -1,0 +1,38 @@
+{
+  "semana": "2026-12-14",
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "carruseles": [
+    {
+      "dia": "2026-12-14",
+      "ficha": "carrusel-salario-minimo-2027.json",
+      "imagenes": 6
+    },
+    {
+      "dia": "2026-12-18",
+      "ficha": "carrusel-loteria-navidad.json",
+      "imagenes": 7
+    }
+  ],
+  "publicaciones": [
+    {
+      "dia": "2026-12-16",
+      "archivo": "2026-12-16-base-autonomos-2027.png",
+      "antetitulo": "Seguridad Social · Autónomos",
+      "titular": "Elige tu cuota de enero hasta el 31 de diciembre",
+      "puntos": [
+        "Si cambias tu base hasta el 31 de diciembre, se aplica desde el 1 de enero.",
+        "Hasta seis cambios al año, en Import@ss.",
+        "Es provisional: luego se regulariza con lo que ganes."
+      ],
+      "fuente": "Tesorería General de la Seguridad Social",
+      "fuentes_url": [
+        "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/CotizacionRecaudacionTrabajadores/10721/10724/1320/1322",
+        "https://www.seg-social.es/wps/portal/wss/internet/HerramientasWeb/9d2fd4f1-ab0f-42a6-8d10-2e74b378ee24",
+        "https://revista.seg-social.es/-/nueva-guia-autonomos-cambio-cuota",
+        "https://portal.seg-social.gob.es/wps/portal/importass/importass/otras_secciones/regularizacion"
+      ],
+      "texto_instagram": "Si eres autónomo y tus ingresos van a cambiar en 2027, tienes hasta el 31 de diciembre para ajustar tu cuota desde enero.\n\nLa cuota depende de la base de cotización que eliges según lo que prevés ganar (tus rendimientos netos). La Seguridad Social permite cambiarla hasta seis veces al año, cada dos meses:\n\n· Si lo pides entre el 1 de noviembre y el 31 de diciembre, la nueva base se aplica desde el 1 de enero de 2027.\n· Si se te pasa, la siguiente ventana es enero y febrero, con efectos el 1 de marzo.\n· Se hace en Import@ss, en el servicio «Base de cotización y rendimientos».\n\nDos ideas para decidir: la base es provisional, porque después se regulariza con los rendimientos que Hacienda comunica a la Seguridad Social; y una base más alta cuesta más cada mes, pero mejora lo que cobrarías de baja o al jubilarte (si al regularizar tus rendimientos no llegan, se ajusta a la baja, salvo que pidas mantenerla).\n\n¿Prevés ganar más o menos el año que viene? Lo revisamos contigo.\n\n#Autónomos #SeguridadSocial #CuotaAutónomos #Arahal",
+      "texto_facebook": "Si eres autónomo y tus ingresos van a cambiar en 2027, tienes hasta el 31 de diciembre para ajustar tu cuota desde enero.\n\nLa cuota depende de la base de cotización que eliges según lo que prevés ganar (tus rendimientos netos). La Seguridad Social permite cambiarla hasta seis veces al año, cada dos meses:\n\n· Si lo pides entre el 1 de noviembre y el 31 de diciembre, la nueva base se aplica desde el 1 de enero de 2027.\n· Si se te pasa, la siguiente ventana es enero y febrero, con efectos el 1 de marzo.\n· Se hace en Import@ss, en el servicio «Base de cotización y rendimientos».\n\nDos ideas para decidir: la base es provisional, porque después se regulariza con los rendimientos que Hacienda comunica a la Seguridad Social; y una base más alta cuesta más cada mes, pero mejora lo que cobrarías de baja o al jubilarte (si al regularizar tus rendimientos no llegan, se ajusta a la baja, salvo que pidas mantenerla).\n\n¿Prevés ganar más o menos el año que viene? Lo revisamos contigo.\n\nManaute · Abogados y asesores fiscales · Arahal"
+    }
+  ]
+}

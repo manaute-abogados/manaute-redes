@@ -1,0 +1,56 @@
+{
+  "prefijo": "2026-12-18-loteria-navidad-hacienda",
+  "dia": "2026-12-18",
+  "portada": {
+    "antetitulo": "Fiscal · Lotería de Navidad",
+    "titular": "Lo que Hacienda se queda de tu décimo",
+    "subtitulo": "Cinco claves antes del sorteo del 22 de diciembre.",
+    "nota": "Gravamen especial sobre premios de loterías (Ley 35/2006 del IRPF). Importes por décimo de 20 €."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "Premios de hasta 40.000 €",
+      "titular": "Hasta 40.000 € por décimo, sin impuestos",
+      "texto": "Los cuartos (20.000 €), los quintos (6.000 €) y los premios menores se cobran íntegros.",
+      "destacado": "Exentos: 40.000 €"
+    },
+    {
+      "antetitulo": "Premios grandes",
+      "titular": "Por encima, el 20 % de lo que excede",
+      "texto": "El Gordo da 400.000 € por décimo: Hacienda retiene 72.000 €. También tributan el segundo (125.000 €) y el tercero (50.000 €).",
+      "destacado": "Gordo: cobras 328.000 €"
+    },
+    {
+      "antetitulo": "Al cobrar",
+      "titular": "Te lo retienen y no va a tu Renta",
+      "texto": "Quien paga el premio retiene el 20 % al cobrarlo. No tienes que incluirlo en tu declaración de la Renta.",
+      "destacado": "Retención del 20 %"
+    },
+    {
+      "antetitulo": "Décimos compartidos",
+      "titular": "Si lo compartes, deja constancia",
+      "texto": "La exención de 40.000 € se reparte entre quienes comparten el décimo. Al cobrar, identifica a cada uno y su parte.",
+      "destacado": "Una exención por décimo"
+    },
+    {
+      "antetitulo": "Plazo para cobrar",
+      "titular": "Tienes tres meses para cobrarlo",
+      "texto": "El derecho a cobrar caduca a los tres meses, contados desde el día siguiente al sorteo.",
+      "destacado": "Hasta el 22/03/2027"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Te ha tocado y no sabes cómo cobrarlo o repartirlo?",
+    "texto": "Lo revisamos contigo antes de mover el dinero."
+  },
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "fuente": "AEAT · Gravamen especial sobre premios de loterías · SELAE, dossier Navidad 2026",
+  "fuentes_url": [
+    "https://sede.agenciatributaria.gob.es/Sede/todas-noticias/2025/diciembre/15/premios-sorteo-loteria-navidad.html",
+    "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c02-irpf-cuestiones-generales/sujecion-irpf-aspectos-materiales/delimitacion-negativa-hecho-imponible-rentas-sujetas/gravamen-especial-sobre-premios-determinadas-apuestas.html",
+    "https://sede.agenciatributaria.gob.es/Sede/no-residentes/irnr-sin-establecimiento-permanente/gravamen-especial-sobre-premios-loterias-apuestas.html",
+    "https://www.loteriasyapuestas.es/f/loterias/documentos/Loter%C3%ADa%20Nacional/Dossier%20de%20prensa/DOSSIER-NAVIDAD-2026.pdf"
+  ],
+  "texto_instagram": "¿Cuánto se queda Hacienda si te toca la Lotería de Navidad? Menos de lo que mucha gente cree.\n\nEl sorteo es el martes 22 de diciembre. Cinco claves, con importes por décimo de 20 €:\n\n1. Los premios de hasta 40.000 € por décimo no pagan impuestos: los cuartos (20.000 €) y los quintos (6.000 €) se cobran íntegros.\n2. Por encima de 40.000 €, Hacienda se queda el 20 % de lo que excede. El Gordo (400.000 € por décimo) deja 328.000 € netos; también tributan el segundo (125.000 €) y el tercero (50.000 €).\n3. Ese 20 % se retiene al cobrar, y el premio no se incluye en tu declaración de la Renta.\n4. Si compartes el décimo, la exención de 40.000 € se reparte entre todos. Al cobrar, conviene dejar identificados a quienes lo comparten y la parte de cada uno.\n5. Hay tres meses para cobrar: hasta el 22 de marzo de 2027.\n\nDesliza para verlo con números.\n\nY si te toca algo grande, antes de repartir o mover el dinero, lo revisamos contigo.\n\n#LoteríaDeNavidad #Hacienda #Impuestos #Arahal",
+  "texto_facebook": "¿Cuánto se queda Hacienda si te toca la Lotería de Navidad? Menos de lo que mucha gente cree.\n\nEl sorteo es el martes 22 de diciembre. Cinco claves, con importes por décimo de 20 €:\n\n1. Los premios de hasta 40.000 € por décimo no pagan impuestos: los cuartos (20.000 €) y los quintos (6.000 €) se cobran íntegros.\n2. Por encima de 40.000 €, Hacienda se queda el 20 % de lo que excede. El Gordo (400.000 € por décimo) deja 328.000 € netos; también tributan el segundo (125.000 €) y el tercero (50.000 €).\n3. Ese 20 % se retiene al cobrar, y el premio no se incluye en tu declaración de la Renta.\n4. Si compartes el décimo, la exención de 40.000 € se reparte entre todos. Al cobrar, conviene dejar identificados a quienes lo comparten y la parte de cada uno.\n5. Hay tres meses para cobrar: hasta el 22 de marzo de 2027.\n\nDesliza para verlo con números.\n\nY si te toca algo grande, antes de repartir o mover el dinero, lo revisamos contigo.\n\nManaute · Abogados y asesores fiscales · Arahal"
+}
