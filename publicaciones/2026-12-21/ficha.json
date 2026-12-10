@@ -1,9 +1,9 @@
 {
   "semana": "2026-12-21",
-  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "estado": "publicada el 10/12/2026 a las 22:57 (aprobada por Miguel: «Publicamos ahora»)",
   "carruseles": [
     {
-      "dia": "2026-12-21",
+      "dia": "2026-12-10",
       "ficha": "carrusel-cestas-navidad.json",
       "imagenes": 6
     }
