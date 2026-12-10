@@ -1,0 +1,52 @@
+{
+  "prefijo": "2026-12-21-cestas-navidad",
+  "dia": "2026-12-21",
+  "portada": {
+    "antetitulo": "Empresas y autónomos · Navidad",
+    "titular": "Tu cesta de Navidad también pasa por Hacienda",
+    "subtitulo": "Lo que tienes que saber si regalas cestas a tu plantilla o a tus clientes.",
+    "nota": "Ley del IRPF (art. 42), Ley del Impuesto sobre Sociedades (art. 15.e), Ley del IVA (art. 96) y consultas de la Dirección General de Tributos."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "Para el trabajador",
+      "titular": "Es salario en especie",
+      "texto": "La cesta va en la nómina, con su ingreso a cuenta del IRPF. No hay un importe mínimo exento.",
+      "destacado": "En la nómina de diciembre"
+    },
+    {
+      "antetitulo": "Seguridad Social",
+      "titular": "También cotiza",
+      "texto": "Su valor se suma a la base de cotización del mes, como el resto del salario.",
+      "destacado": "Suma a la base de cotización"
+    },
+    {
+      "antetitulo": "Para la empresa",
+      "titular": "Es gasto deducible",
+      "texto": "En Sociedades, y en el IRPF del autónomo en estimación directa, si responde a la costumbre de la empresa con su personal. Los regalos a clientes y proveedores, con un límite.",
+      "destacado": "Clientes: hasta el 1 % de la cifra de negocios"
+    },
+    {
+      "antetitulo": "IVA",
+      "titular": "El IVA de la cesta no se deduce",
+      "texto": "Ni en las de empleados ni en las de clientes: la ley excluye el IVA de las atenciones a clientes, asalariados o terceros.",
+      "destacado": "Sin deducción de IVA"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Das cestas este año?",
+    "texto": "Si tienes dudas sobre cómo reflejarlas en la nómina o en tus impuestos, lo revisamos contigo."
+  },
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "fuente": "Ley 35/2006 del IRPF (art. 42) · Ley 27/2014 del IS (art. 15.e) · Ley 37/1992 del IVA (art. 96.Uno.5.º) · LGSS (art. 147) · DGT V2982-17 y V1905-15",
+  "fuentes_url": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12328",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11724",
+    "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V2982-17",
+    "https://petete.tributos.hacienda.gob.es/consultas/?num_consulta=V1905-15"
+  ],
+  "texto_instagram": "Si este año regalas cestas de Navidad, Hacienda y la Seguridad Social también tienen algo que decir.\n\nLo que conviene saber, tanto si las das a tu plantilla como a tus clientes:\n\n1. Para el trabajador, la cesta es salario en especie. Va en la nómina, con su ingreso a cuenta del IRPF. No hay un importe mínimo exento.\n2. También cotiza: su valor se suma a la base de cotización del mes.\n3. Para la empresa es un gasto deducible en el Impuesto sobre Sociedades, y en el IRPF del autónomo en estimación directa, si responde a la costumbre de la empresa con su personal. Los regalos a clientes y proveedores se deducen con el límite del 1 % de la cifra de negocios.\n4. El IVA de las cestas no se deduce, ni en las de empleados ni en las de clientes.\n\nDesliza para verlo de un vistazo.\n\nSi tienes dudas sobre cómo reflejarlas en la nómina de diciembre o en tus impuestos, lo revisamos contigo.\n\n#CestasDeNavidad #Empresas #Autónomos #Nóminas #Arahal",
+  "texto_facebook": "Si este año regalas cestas de Navidad, Hacienda y la Seguridad Social también tienen algo que decir.\n\nLo que conviene saber, tanto si las das a tu plantilla como a tus clientes:\n\n1. Para el trabajador, la cesta es salario en especie. Va en la nómina, con su ingreso a cuenta del IRPF. No hay un importe mínimo exento.\n2. También cotiza: su valor se suma a la base de cotización del mes.\n3. Para la empresa es un gasto deducible en el Impuesto sobre Sociedades, y en el IRPF del autónomo en estimación directa, si responde a la costumbre de la empresa con su personal. Los regalos a clientes y proveedores se deducen con el límite del 1 % de la cifra de negocios.\n4. El IVA de las cestas no se deduce, ni en las de empleados ni en las de clientes.\n\nDesliza para verlo de un vistazo.\n\nSi tienes dudas sobre cómo reflejarlas en la nómina de diciembre o en tus impuestos, lo revisamos contigo.\n\nManaute · Abogados y asesores fiscales · Arahal"
+}
