@@ -52,5 +52,10 @@
   "buffer_borradores": {
     "instagram": "6b1b1c3f699ba699247f68b7",
     "facebook": "6b1b1c4087a8e6ef897596f0"
+  },
+  "portada_imagen": {
+    "archivo": "2026-12-21-cestas-navidad-portada.png",
+    "origen": "Ilustración generada con IA (Google Nano Banana) a partir de un prompt sin personas, marcas ni lugares reales; titular, sello y pie añadidos con las tipografías de marca. Sustituye a la portada 1 generada por generar_carrusel.py.",
+    "ia": true
   }
 }
