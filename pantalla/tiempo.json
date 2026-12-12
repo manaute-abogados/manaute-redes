@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-12T21:37",
+ "actualizado": "2026-12-12T23:32",
  "hoy": {
-  "temp": 10,
+  "temp": 9,
   "estado": "Despejado",
   "icono": "luna",
   "max": 17,
@@ -11,8 +11,8 @@
  "dias": [
   {
    "dia": "Domingo",
-   "estado": "Despejado",
-   "icono": "sol",
+   "estado": "Poco nuboso",
+   "icono": "sol-nubes",
    "max": 19,
    "min": 4,
    "lluvia": 0
