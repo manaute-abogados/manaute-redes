@@ -1,0 +1,11 @@
+{
+  "semana": "2026-12-12",
+  "estado": "borrador pendiente de aprobación",
+  "carruseles": [
+    {
+      "dia": "2026-12-12",
+      "ficha": "carrusel-escision-nave.json",
+      "imagenes": 9
+    }
+  ]
+}
