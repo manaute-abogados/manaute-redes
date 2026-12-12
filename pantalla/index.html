@@ -48,7 +48,7 @@ html,body{margin:0;height:100%;background:#000;overflow:hidden;color-scheme:dark
 .dia .n{font-size:40px;font-weight:500;width:250px;flex:none}
 .dia .t{font-size:40px}
 .dia .t span{color:var(--arena)}
-.dia .ll{font-size:28px;color:var(--verde);margin-left:auto}
+.dia .ll{font-size:28px;color:var(--verde);margin-left:auto;padding-left:24px}
 .ejemplo{position:absolute;right:30px;top:24px;font-size:22px;background:#c33;color:#fff;padding:6px 14px;border-radius:8px}
 .d .c>*{opacity:0;transform:translateY(30px)}
 .d.on .c>*{animation:entra .8s forwards}
@@ -99,21 +99,30 @@ var TIEMPO = null;
     nubes:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 76h46a16 16 0 0 0 0-32 22 22 0 0 0-42 5 14 14 0 0 0-4 27z"/></svg>',
     lluvia:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 62h46a16 16 0 0 0 0-32 22 22 0 0 0-42 5 14 14 0 0 0-4 27z"/><path d="M36 72l-4 12M52 72l-4 12M68 72l-4 12"/></svg>',
     tormenta:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 62h46a16 16 0 0 0 0-32 22 22 0 0 0-42 5 14 14 0 0 0-4 27z"/><path d="M52 66l-8 14h12l-8 14"/></svg>',
+    luna:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M62 18a32 32 0 1 0 22 44 26 26 0 0 1-22-44z"/></svg>',
+    'luna-nubes':'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M44 12a20 20 0 1 0 16 30 16 16 0 0 1-16-30z"/><path d="M34 84h40a14 14 0 0 0 0-28 20 20 0 0 0-38 4 12 12 0 0 0-2 24z"/></svg>',
+    nieve:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 62h46a16 16 0 0 0 0-32 22 22 0 0 0-42 5 14 14 0 0 0-4 27z"/><path d="M36 76v10M31 81h10M60 76v10M55 81h10"/></svg>',
     niebla:'<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M18 40h64M12 54h76M18 68h64"/></svg>'
   };
   function ico(n){ return ICO[n] || ICO.nubes; }
   function tiempoBloque(nombre){
     var T = TIEMPO; if (!T || !T.hoy) return null;
+    // Si los datos tienen más de 6 horas (sin conexión o clave caducada), no se muestra el tiempo.
+    if (!T.ejemplo && T.actualizado){
+      var p = T.actualizado.split(/[-T:]/), f = new Date(+p[0], +p[1]-1, +p[2], +p[3], +p[4]);
+      if (Date.now() - f.getTime() > 6*3600000) return null;
+    }
+    var hora = T.actualizado ? ' · actualizado a las ' + escapar(T.actualizado.substr(11,5)) : '';
     var aviso = T.ejemplo ? '<div class="ejemplo">Datos de ejemplo</div>' : '';
-    var fuente = '<div class="fuente">Fuente: ' + escapar(T.fuente || 'AEMET') + '</div>';
+    var fuente = '<div class="fuente">Fuente: ' + escapar(T.fuente || 'AEMET') + hora + '</div>';
     if (nombre === 'tiempo-hoy') return { verde:true, html: aviso +
-      '<div class="c"><div class="ante">El tiempo en Arahal</div><div class="ico">' + ico(T.hoy.icono) + '</div>' +
+      '<div class="c"><div class="ante">Arahal, ahora</div><div class="ico">' + ico(T.hoy.icono) + '</div>' +
       '<div class="grados">' + escapar(T.hoy.temp) + '°</div><div class="txt">' + escapar(T.hoy.estado) + ' · máx. ' + escapar(T.hoy.max) + '° · mín. ' + escapar(T.hoy.min) + '°</div></div>' + fuente };
     return { verde:false, html: aviso + '<div class="c"><div class="ante">Próximos días</div><div class="dias">' +
       (T.dias || []).slice(0,4).map(function(d){
         return '<div class="dia" style="color:#1f4438"><div class="ico">' + ico(d.icono) + '</div><div class="n" style="color:#1c1a18">' + escapar(d.dia) + '</div>' +
           '<div class="t" style="color:#1c1a18">' + escapar(d.max) + '° <span>/ ' + escapar(d.min) + '°</span></div>' +
-          (d.lluvia ? '<div class="ll">Lluvia ' + escapar(d.lluvia) + '&nbsp;%</div>' : '') + '</div>';
+          (d.lluvia >= 20 ? '<div class="ll">Lluvia ' + escapar(d.lluvia) + '&nbsp;%</div>' : '') + '</div>';
       }).join('') + '</div></div>' + fuente };
   }
 
@@ -198,7 +207,7 @@ var TIEMPO = null;
 
   function cargarTiempo(despues){
     var y = new XMLHttpRequest();
-    y.open('GET', 'tiempo.json?v=' + Date.now(), true); y.timeout = 10000;
+    y.open('GET', 'https://raw.githubusercontent.com/manaute-abogados/manaute-redes/main/pantalla/tiempo.json?v=' + Date.now(), true); y.timeout = 10000;
     y.onload = function(){ try { var t = JSON.parse(y.responseText); if (t && t.hoy) TIEMPO = t; } catch(e){} despues(); };
     y.onerror = y.ontimeout = function(){ despues(); };
     try { y.send(); } catch(e){ despues(); }

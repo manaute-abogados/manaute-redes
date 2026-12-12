@@ -15,4 +15,7 @@ y se recarga sola de madrugada. Si no hay conexión, sigue con la última copia 
 - Cada diapositiva tiene dos mitades (`izq` y `der`) porque el marco de la ventana tapa unos 8 cm en el centro.
   La franja libre se ajusta en `marco` (`centro` y `ancho`, en píxeles; 160 px ≈ 10 cm).
 - La pantalla no tiene altavoces: vídeos siempre con subtítulos.
-- El tiempo (`tiempo.json`, fuente AEMET) aparece solo cuando exista ese archivo.
+- El tiempo (`tiempo.json`, fuente AEMET) lo actualiza cada hora la acción `.github/workflows/tiempo.yml`
+  con `herramientas/tiempo_aemet.py`. Necesita el secreto `AEMET_API_KEY`. La clave de AEMET **caduca a los 3 meses**:
+  si los datos tienen más de 6 horas, la pantalla oculta el tiempo sola. Para renovarla, pedir una clave nueva en
+  https://opendata.aemet.es/centrodedescargas/altaUsuario y sustituir el secreto. Nunca poner la clave en un archivo.
