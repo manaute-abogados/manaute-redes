@@ -1,0 +1,183 @@
+{
+  "nota": "Contenido de la pantalla del escaparate (LG 55XS4J-B). Solo material ya aprobado por Miguel. Cada diapositiva tiene mitad izquierda (izq) y derecha (der) para respetar el marco central de la ventana. Tipos de mitad: imagen, video, bloque (marca, servicios, quienes, instagram, contacto, tiempo-hoy, tiempo-dias) o texto. desde/hasta (AAAA-MM-DD) limitan las fechas en que sale una diapositiva.",
+  "marco": {
+    "centro": 960,
+    "ancho": 160
+  },
+  "segundos": 12,
+  "recargarMinutos": 60,
+  "diapositivas": [
+    {
+      "izq": {
+        "bloque": "marca"
+      },
+      "der": {
+        "bloque": "servicios"
+      },
+      "segundos": 14
+    },
+    {
+      "segundos": 14,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Manaute",
+          "titulo": "Abogados y asesores fiscales en Arahal"
+        }
+      },
+      "der": {
+        "bloque": "quienes"
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-1.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-2.png"
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-3.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-4.png"
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-5.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-6.png"
+      }
+    },
+    {
+      "segundos": 12,
+      "izq": {
+        "bloque": "tiempo-hoy"
+      },
+      "der": {
+        "bloque": "tiempo-dias"
+      }
+    },
+    {
+      "segundos": 14,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Laboral",
+          "titulo": "El salario mínimo sube a 1.286 € al mes en 2027"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Desde el 1 de enero",
+          "lista": [
+            "42,87 € al día en jornada completa",
+            "Al menos 18.004 € al año con las pagas extra",
+            "5,3 % más que en 2026"
+          ],
+          "fuente": "Real Decreto 1013/2026 · BOE 19/11/2026"
+        }
+      }
+    },
+    {
+      "desde": "2026-12-01",
+      "hasta": "2026-12-31",
+      "segundos": 14,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Hasta el 31 de diciembre",
+          "titulo": "Cierra el año con tus impuestos en orden"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Antes de fin de año",
+          "lista": [
+            "Particulares: repasa tu renta de 2026",
+            "Autónomos: elige tu cuota de enero",
+            "Empresas: cierre contable y fiscal"
+          ],
+          "pie": "Lo revisamos contigo."
+        }
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-07/2026-12-07-verifactu-2028.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-07/2026-12-09-renuncia-modulos-2027.png"
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-07/2026-12-11-cierre-renta-2026.png"
+      },
+      "der": {
+        "bloque": "instagram"
+      }
+    },
+    {
+      "segundos": 14,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Autónomos",
+          "titulo": "Menos trámites con Hacienda en 2027"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Lo que cambia",
+          "lista": [
+            "IVA en una sola declaración anual, voluntario, hasta 85.000 €",
+            "Pago fraccionado del IRPF al 19 % si facturas menos de 250.000 €",
+            "Gastos de difícil justificación: del 5 % al 10 % (máx. 3.000 €)"
+          ],
+          "fuente": "Real Decreto-ley 43/2026 · BOE 25/11/2026 · pendiente de convalidación"
+        }
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-portada.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-2.png"
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-3.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-4.png"
+      }
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-5.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-6.png"
+      }
+    },
+    {
+      "izq": {
+        "bloque": "contacto"
+      },
+      "der": {
+        "bloque": "marca"
+      },
+      "segundos": 14
+    }
+  ]
+}
