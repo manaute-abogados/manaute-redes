@@ -11,7 +11,7 @@ y se recarga sola de madrugada. Si no hay conexión, sigue con la última copia 
 
 ## Reglas
 
-- Solo entra material **ya aprobado por Miguel** (publicaciones con estado «programada» o «publicada»).
+- Publicaciones de redes: solo las **ya aprobadas por Miguel**. Noticias de la pantalla: sin aprobación, con las normas de `CLAUDE.md` (apartado «Pantalla del escaparate»).
 - Cada diapositiva tiene dos mitades (`izq` y `der`) porque el marco de la ventana tapa unos 8 cm en el centro.
   La franja libre se ajusta en `marco` (`centro` y `ancho`, en píxeles; 160 px ≈ 10 cm).
 - La pantalla no tiene altavoces: vídeos siempre con subtítulos.

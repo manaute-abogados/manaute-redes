@@ -85,6 +85,40 @@ Terminar con: «Responde "Apruebo todo", o dime qué cambiar (por ejemplo: "camb
 Para cada borrador aprobado: `edit_post` con `mode: customScheduled` y `dueAt` = su día a las 09:30:00+01:00
 (o +02:00 en horario de verano), quitando el borrador (`saveToDraft: false`). Confirmar a Miguel lo programado.
 Actualizar `estado` en la ficha a «programada» y subir el cambio.
+Después, añadir esas publicaciones a la pantalla del escaparate (ver «Pantalla del escaparate», punto B).
+
+## Pantalla del escaparate
+
+La pantalla LG del escaparate muestra en bucle `https://manaute-abogados.github.io/manaute-redes/pantalla/`.
+Su contenido está en `pantalla/pantalla.json` (detalles en `pantalla/LEEME.md`). El tiempo de Arahal (AEMET)
+lo actualiza sola cada hora una acción de GitHub: no se toca. Cada diapositiva tiene dos mitades (`izq` y `der`)
+porque el marco de la ventana tapa el centro: nunca se pone una imagen o un texto que cruce la mitad.
+
+**A. Noticias de la pantalla (cada jueves, en la tarea semanal). NO necesitan la aprobación de Miguel**
+(decisión de Miguel de 12/12/2026), siempre que cumplan TODO lo siguiente; si hay la menor duda, se descarta:
+- 2 o 3 noticias breves de la semana, de fuentes oficiales (las mismas del selector de noticias), distintas de las
+  publicaciones de redes de esa semana. Redactadas con palabras propias: nunca se copian titulares ni textos de prensa.
+- Cada noticia es una diapositiva: `izq` = `texto` con `fondo: verde`, `antetitulo` «Actualidad · {materia}» y
+  `titulo` de 6–10 palabras con la consecuencia para el lector; `der` = `texto` con `fondo: hueso`, `antetitulo`
+  breve, `lista` de 2–3 puntos de menos de 60 caracteres y `fuente` (norma + diario oficial y fecha).
+  Fechas: `desde` = lunes de la semana siguiente, `hasta` = 13 días después.
+- Pasa la lista de control del supervisor y, además, las normas de publicidad de la abogacía: art. 6 del Código
+  Deontológico de la Abogacía Española (2019), Estatuto General de la Abogacía Española (RD 135/2021) y
+  Ley 34/1988, General de Publicidad: información veraz, objetiva y comprobable; sin promesas ni resultados;
+  sin comparaciones ni alusiones a otros despachos; sin incitar al pleito ni dirigirse a víctimas o afectados
+  concretos; sin datos ni casos de clientes; sin emblemas oficiales; si la norma está pendiente de convalidación,
+  se dice en la fuente.
+- Avisa a Miguel en la ficha de revisión, en una línea por noticia, de lo que ha entrado en la pantalla.
+
+**B. Publicaciones aprobadas.** Solo cuando Miguel aprueba (nunca antes), añadirlas a `pantalla.json`:
+carruseles por parejas de diapositivas (1|2, 3|4…; si sobra una, con `{"bloque": "instagram"}` al lado);
+imágenes sueltas de dos en dos. Ruta de la imagen: `../publicaciones/{SEMANA}/{ARCHIVO}`.
+Fechas: `desde` = día en que se publica en redes, `hasta` = 4 semanas después.
+
+**C. Orden y comprobación.** Mantener las diapositivas fijas (marca, quiénes somos, tiempo, contacto) repartidas
+entre el resto y no pasar de unas 20 diapositivas. Ejecutar siempre `python3 herramientas/actualizar_pantalla.py`
+(quita lo caducado, comprueba que todo existe y actualiza la copia de reserva de `index.html`) y subir los cambios.
+Si da errores, corregirlos antes de subir.
 
 ## Circular mensual por email (fase 2, pendiente)
 
