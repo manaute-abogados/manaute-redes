@@ -31,6 +31,61 @@
     },
     {
       "izq": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-1.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-2.png"
+      },
+      "segundos": 25,
+      "desde": "2026-12-12",
+      "hasta": "2027-02-06"
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-3.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-4.png"
+      },
+      "segundos": 25,
+      "desde": "2026-12-12",
+      "hasta": "2027-02-06"
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-5.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-6.png"
+      },
+      "segundos": 25,
+      "desde": "2026-12-12",
+      "hasta": "2027-02-06"
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-7.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-8.png"
+      },
+      "segundos": 25,
+      "desde": "2026-12-12",
+      "hasta": "2027-02-06"
+    },
+    {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-9.png"
+      },
+      "der": {
+        "bloque": "instagram"
+      },
+      "segundos": 25,
+      "desde": "2026-12-12",
+      "hasta": "2027-02-06"
+    },
+    {
+      "izq": {
         "imagen": "../publicaciones/2026-12-04/2026-12-04-complemento-it-545-dias-1.png"
       },
       "der": {
