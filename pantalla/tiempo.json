@@ -1,12 +1,12 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-14T07:16",
+ "actualizado": "2026-12-14T09:59",
  "hoy": {
-  "temp": 5,
+  "temp": 6,
   "estado": "Despejado",
-  "icono": "luna",
+  "icono": "sol",
   "max": 20,
-  "min": 5
+  "min": 4
  },
  "dias": [
   {
@@ -23,22 +23,22 @@
    "icono": "lluvia",
    "max": 19,
    "min": 5,
-   "lluvia": 65
+   "lluvia": 85
   },
   {
    "dia": "Jueves",
-   "estado": "Cubierto con lluvia",
+   "estado": "Muy nuboso con lluvia",
    "icono": "lluvia",
-   "max": 14,
+   "max": 16,
    "min": 8,
    "lluvia": 95
   },
   {
    "dia": "Viernes",
-   "estado": "Muy nuboso con lluvia",
+   "estado": "Cubierto con lluvia",
    "icono": "lluvia",
    "max": 18,
-   "min": 9,
+   "min": 10,
    "lluvia": 95
   }
  ]
