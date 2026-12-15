@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-15T20:50",
+ "actualizado": "2026-12-15T22:31",
  "hoy": {
-  "temp": 12,
+  "temp": 10,
   "estado": "Poco nuboso",
   "icono": "luna-nubes",
   "max": 19,
@@ -19,7 +19,7 @@
   },
   {
    "dia": "Jueves",
-   "estado": "Intervalos nubosos con lluvia",
+   "estado": "Nuboso con lluvia",
    "icono": "lluvia",
    "max": 15,
    "min": 8,
