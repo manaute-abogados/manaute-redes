@@ -1,0 +1,50 @@
+{
+  "prefijo": "2026-12-21-pensiones-2027",
+  "dia": "2026-12-21",
+  "portada": {
+    "antetitulo": "Pensiones 2027 · Seguridad Social",
+    "titular": "Tu pensión sube un 3,5 % en enero",
+    "subtitulo": "Y las mínimas y no contributivas, bastante más. Lo que cambia desde el 1 de enero.",
+    "nota": "Real Decreto-ley 46/2026 (BOE 16/12/2026), pendiente de convalidación por el Congreso."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "Pensiones contributivas",
+      "titular": "Suben un 3,5 %",
+      "texto": "Jubilación, viudedad, incapacidad… El 3,5 % es la inflación media de los últimos doce meses.",
+      "destacado": "Desde el 1 de enero"
+    },
+    {
+      "antetitulo": "Pensiones mínimas",
+      "titular": "Las mínimas suben más",
+      "texto": "En torno a un 8,8 %. Las que tienen cónyuge a cargo y las de viudedad con cargas familiares, un 14,2 %.",
+      "destacado": "Hasta +14,2 %"
+    },
+    {
+      "antetitulo": "Jubilación mínima · 65 años o más",
+      "titular": "14.266 € al año",
+      "texto": "Si no tienes cónyuge. Con cónyuge a cargo, 20.088,60 €. En 14 pagas y solo si no superas ciertos ingresos.",
+      "destacado": "En 2026: 13.106,80 €"
+    },
+    {
+      "antetitulo": "No contributivas e IMV",
+      "titular": "Suben un 14,1 %",
+      "texto": "Las pensiones no contributivas y el ingreso mínimo vital.",
+      "destacado": "+14,1 %"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Te corresponde la pensión mínima?",
+    "texto": "Si tienes dudas o algo no te cuadra en tu pensión de enero, lo revisamos contigo."
+  },
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "fuente": "Real Decreto-ley 46/2026 (BOE 16/12/2026) · Ministerio de Inclusión, Seguridad Social y Migraciones, nota de 15/12/2026",
+  "fuentes_url": [
+    "https://www.inclusion.gob.es/w/aprobada-la-revalorizacion-de-casi-13-millones-de-pensiones-y-prestaciones-en-2027%C2%A0",
+    "https://www.inclusion.gob.es/documents/20121/0/20261215+NP+REVA+2027.pdf/f389858d-99ed-0bf3-5007-ae5590c94891?t=1797335061497",
+    "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx",
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373"
+  ],
+  "texto_instagram": "Si cobras una pensión, en enero la verás subir: un 3,5 % con carácter general.\n\nEl Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre, fija la subida de las pensiones para 2027. Se aplica desde el 1 de enero y todavía debe convalidarlo el Congreso.\n\n1. Pensiones contributivas (jubilación, viudedad, incapacidad…): suben un 3,5 %, lo mismo que la inflación media de los últimos doce meses.\n2. Pensiones mínimas: en torno a un 8,8 %. Las que tienen cónyuge a cargo y las de viudedad con cargas familiares, un 14,2 %.\n3. Jubilación mínima con 65 años o más: 14.266 € al año si no tienes cónyuge y 20.088,60 € con cónyuge a cargo, repartidos en 14 pagas. Para cobrar la mínima no se pueden superar ciertos ingresos.\n4. Pensiones no contributivas e ingreso mínimo vital: suben un 14,1 %.\n\nDesliza para verlo de un vistazo.\n\nSi no sabes si te corresponde la pensión mínima o algo no te cuadra en tu pensión de enero, lo revisamos contigo.\n\n#Pensiones2027 #Jubilación #SeguridadSocial #Arahal",
+  "texto_facebook": "Si cobras una pensión, en enero la verás subir: un 3,5 % con carácter general.\n\nEl Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre, fija la subida de las pensiones para 2027. Se aplica desde el 1 de enero y todavía debe convalidarlo el Congreso.\n\n1. Pensiones contributivas (jubilación, viudedad, incapacidad…): suben un 3,5 %, lo mismo que la inflación media de los últimos doce meses.\n2. Pensiones mínimas: en torno a un 8,8 %. Las que tienen cónyuge a cargo y las de viudedad con cargas familiares, un 14,2 %.\n3. Jubilación mínima con 65 años o más: 14.266 € al año si no tienes cónyuge y 20.088,60 € con cónyuge a cargo, repartidos en 14 pagas. Para cobrar la mínima no se pueden superar ciertos ingresos.\n4. Pensiones no contributivas e ingreso mínimo vital: suben un 14,1 %.\n\nDesliza para verlo de un vistazo.\n\nSi no sabes si te corresponde la pensión mínima o algo no te cuadra en tu pensión de enero, lo revisamos contigo.\n\nManaute · Abogados y asesores fiscales · Arahal"
+}

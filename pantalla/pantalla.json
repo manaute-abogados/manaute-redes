@@ -147,6 +147,30 @@
       "hasta": "2027-01-10"
     },
     {
+      "segundos": 21,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Autónomos",
+          "titulo": "Más fondos para la ayuda andaluza al inicio de actividad"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Ayuda ya solicitada",
+          "lista": [
+            "De 3.800 a 5.500 € por persona",
+            "Unas 8.400 solicitudes válidas más",
+            "No se abre un plazo nuevo"
+          ],
+          "fuente": "Resolución de 14/12/2026 · BOJA n.º 239, 14/12/2026"
+        }
+      },
+      "desde": "2026-12-21",
+      "hasta": "2027-01-03"
+    },
+    {
       "desde": "2026-12-01",
       "hasta": "2026-12-31",
       "segundos": 21,
