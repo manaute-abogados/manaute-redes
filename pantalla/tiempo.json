@@ -1,10 +1,10 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-17T12:55",
+ "actualizado": "2026-12-17T14:20",
  "hoy": {
-  "temp": 13,
-  "estado": "Despejado",
-  "icono": "sol",
+  "temp": 15,
+  "estado": "Nubes altas",
+  "icono": "sol-nubes",
   "max": 17,
   "min": 8
  },
