@@ -1,10 +1,10 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-18T18:49",
+ "actualizado": "2026-12-18T20:08",
  "hoy": {
   "temp": 15,
-  "estado": "Cubierto con lluvia escasa",
-  "icono": "lluvia",
+  "estado": "Cubierto",
+  "icono": "nubes",
   "max": 17,
   "min": 8
  },
