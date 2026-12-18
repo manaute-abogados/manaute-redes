@@ -1,9 +1,9 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-18T08:27",
+ "actualizado": "2026-12-18T10:06",
  "hoy": {
-  "temp": 10,
-  "estado": "Nuboso",
+  "temp": 12,
+  "estado": "Cubierto",
   "icono": "nubes",
   "max": 17,
   "min": 8
@@ -23,7 +23,7 @@
    "icono": "sol-nubes",
    "max": 17,
    "min": 7,
-   "lluvia": 20
+   "lluvia": 10
   },
   {
    "dia": "Lunes",
