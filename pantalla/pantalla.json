@@ -31,6 +31,27 @@
     },
     {
       "izq": {
+        "video": "../publicaciones/2026-12-28/2026-12-29-coche-sl-pantalla.mp4"
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "El coche de tu SL",
+          "lista": [
+            "IVA: deduces el 50 %; para más, hay que probarlo",
+            "Uso privado posible: retribución en especie",
+            "0,26 €/km exentos solo por cuenta ajena"
+          ],
+          "pie": "Lo revisamos contigo.",
+          "fuente": "Ley del IVA, art. 95 · Ley del IRPF, art. 43 · TEAC 30/01/2025"
+        }
+      },
+      "segundos": 56,
+      "desde": "2026-12-19",
+      "hasta": "2027-01-26"
+    },
+    {
+      "izq": {
         "imagen": "../publicaciones/2026-12-12/2026-12-12-escision-nave-1.png"
       },
       "der": {
