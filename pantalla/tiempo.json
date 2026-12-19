@@ -1,10 +1,10 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-19T00:49",
+ "actualizado": "2026-12-19T02:22",
  "hoy": {
   "temp": 14,
-  "estado": "Bruma",
-  "icono": "niebla",
+  "estado": "Muy nuboso",
+  "icono": "nubes",
   "max": 21,
   "min": 9
  },
