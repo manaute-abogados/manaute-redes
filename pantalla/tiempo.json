@@ -1,9 +1,9 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-20T12:50",
+ "actualizado": "2026-12-20T14:12",
  "hoy": {
-  "temp": 13,
-  "estado": "Intervalos nubosos",
+  "temp": 15,
+  "estado": "Poco nuboso",
   "icono": "sol-nubes",
   "max": 16,
   "min": 7
