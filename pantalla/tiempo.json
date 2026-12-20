@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-20T14:12",
+ "actualizado": "2026-12-20T15:05",
  "hoy": {
-  "temp": 15,
+  "temp": 16,
   "estado": "Poco nuboso",
   "icono": "sol-nubes",
   "max": 16,
