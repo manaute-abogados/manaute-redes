@@ -31,6 +31,28 @@
     },
     {
       "izq": {
+        "video": "../publicaciones/2026-12-21/2026-12-22-cinco-numeros-pantalla.mp4"
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Confirmado por el Congreso",
+          "lista": [
+            "Pensiones contributivas: +3,5 %",
+            "Autónomos: 10 % de gastos de difícil justificación",
+            "Nacimiento: 20 semanas. Duelo: 10 días laborables",
+            "Nuevos créditos al consumo: 22 % de TAE máxima general",
+            "Cercanías: 20 € al mes en 2027"
+          ],
+          "fuente": "Reales Decretos-leyes 42 a 46/2026 · BOE 25/11 y 16/12/2026 · convalidados el 22/12/2026"
+        }
+      },
+      "segundos": 62,
+      "desde": "2026-12-22",
+      "hasta": "2026-12-31"
+    },
+    {
+      "izq": {
         "video": "../publicaciones/2026-12-21/2026-12-22-coche-sl-pantalla.mp4"
       },
       "der": {
