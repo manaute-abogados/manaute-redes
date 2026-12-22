@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-22T08:31",
+ "actualizado": "2026-12-22T10:07",
  "hoy": {
-  "temp": 11,
+  "temp": 12,
   "estado": "Cubierto",
   "icono": "nubes",
   "max": 19,
