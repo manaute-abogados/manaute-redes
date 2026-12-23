@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-23T00:52",
+ "actualizado": "2026-12-23T02:28",
  "hoy": {
-  "temp": 9,
+  "temp": 8,
   "estado": "Despejado",
   "icono": "luna",
   "max": 17,
