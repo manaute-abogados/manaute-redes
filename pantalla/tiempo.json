@@ -1,6 +1,6 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-24T20:09",
+ "actualizado": "2026-12-24T20:57",
  "hoy": {
   "temp": 12,
   "estado": "Despejado",
@@ -11,8 +11,8 @@
  "dias": [
   {
    "dia": "Viernes",
-   "estado": "Despejado",
-   "icono": "sol",
+   "estado": "Poco nuboso",
+   "icono": "sol-nubes",
    "max": 20,
    "min": 6,
    "lluvia": 0
@@ -30,15 +30,15 @@
    "estado": "Nubes altas",
    "icono": "sol-nubes",
    "max": 18,
-   "min": 4,
+   "min": 5,
    "lluvia": 0
   },
   {
    "dia": "Lunes",
    "estado": "Intervalos nubosos",
    "icono": "sol-nubes",
-   "max": 13,
-   "min": 4,
+   "max": 16,
+   "min": 7,
    "lluvia": 25
   }
  ]
