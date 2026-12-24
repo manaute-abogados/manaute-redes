@@ -1,0 +1,57 @@
+{
+  "semana": "2026-12-28",
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "carruseles": [
+    {
+      "dia": "2026-12-28",
+      "ficha": "carrusel-deducciones-31-diciembre.json",
+      "imagenes": 6,
+      "estado": "borrador (pendiente de aprobación de Miguel)"
+    }
+  ],
+  "publicaciones": [
+    {
+      "dia": "2026-12-30",
+      "archivo": "2026-12-30-permisos-duelo-nacimiento.png",
+      "antetitulo": "Laboral · Permisos",
+      "titular": "Más días de permiso por duelo y por nacimiento",
+      "puntos": [
+        "Cónyuge, pareja, padres o hijos: 10 días laborables.",
+        "Abuelos, hermanos, nietos o suegros: 3 días, o 5 si te desplazas.",
+        "Nacimiento: 20 semanas por progenitor; la semana nueva, desde marzo de 2027."
+      ],
+      "fuente": "BOE 25/11/2026 · Real Decreto-ley 42/2026 (convalidado)",
+      "fuentes_url": [
+        "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_042_2026.pdf",
+        "https://rtvc.es/congreso-convalida-cinco-decretos-subida-pensiones-2027-22-diciembre-2026/"
+      ],
+      "estado": "borrador (pendiente de aprobación de Miguel)",
+      "texto_instagram": "Si trabajas por cuenta ajena, desde el 26 de noviembre tienes más días de permiso cuando muere un familiar cercano, y los nacimientos desde esa fecha suman una semana más de permiso.\n\nEl Real Decreto-ley 42/2026, publicado en el BOE el 25 de noviembre y convalidado por la Diputación Permanente del Congreso el 22 de diciembre, cambia el Estatuto de los Trabajadores:\n\n1. Duelo por el cónyuge, la pareja de hecho, los padres o los hijos: 10 días laborables, que puedes empezar a disfrutar dentro de las cuatro semanas siguientes al fallecimiento.\n2. Abuelos, hermanos, nietos y familia política cercana (suegros, cuñados…): 3 días laborables, o 5 si necesitas desplazarte.\n3. Nacimiento y cuidado del menor: 20 semanas para cada progenitor (34 en familias monoparentales); las 6 primeras, tras el parto, son obligatorias. La semana nueva vale para los nacimientos desde el 26 de noviembre y se podrá pedir a partir del 1 de marzo de 2027.\n4. También puedes pedir adaptar tu jornada, o reducirla con la parte proporcional de sueldo, para cuidar a un familiar que necesite cuidados paliativos.\n\nSi tienes empresa, conviene revisar cómo encajan estos permisos con tu convenio y tu plantilla.\n\n¿Dudas con algún permiso? Lo revisamos contigo.\n\n#PermisosLaborales #Empresas #Trabajadores #Arahal",
+      "texto_facebook": "Si trabajas por cuenta ajena, desde el 26 de noviembre tienes más días de permiso cuando muere un familiar cercano, y los nacimientos desde esa fecha suman una semana más de permiso.\n\nEl Real Decreto-ley 42/2026, publicado en el BOE el 25 de noviembre y convalidado por la Diputación Permanente del Congreso el 22 de diciembre, cambia el Estatuto de los Trabajadores:\n\n1. Duelo por el cónyuge, la pareja de hecho, los padres o los hijos: 10 días laborables, que puedes empezar a disfrutar dentro de las cuatro semanas siguientes al fallecimiento.\n2. Abuelos, hermanos, nietos y familia política cercana (suegros, cuñados…): 3 días laborables, o 5 si necesitas desplazarte.\n3. Nacimiento y cuidado del menor: 20 semanas para cada progenitor (34 en familias monoparentales); las 6 primeras, tras el parto, son obligatorias. La semana nueva vale para los nacimientos desde el 26 de noviembre y se podrá pedir a partir del 1 de marzo de 2027.\n4. También puedes pedir adaptar tu jornada, o reducirla con la parte proporcional de sueldo, para cuidar a un familiar que necesite cuidados paliativos.\n\nSi tienes empresa, conviene revisar cómo encajan estos permisos con tu convenio y tu plantilla.\n\n¿Dudas con algún permiso? Lo revisamos contigo.\n\nManaute · Abogados y asesores fiscales · Arahal",
+      "supervisor": "Corregido: fecha exacta (26/11), la semana extra se disfruta desde marzo de 2027, reducción de jornada con menos sueldo, Diputación Permanente."
+    },
+    {
+      "dia": "2027-01-01",
+      "archivo": "2027-01-01-cuota-autonomos-2027.png",
+      "antetitulo": "Seguridad Social · Autónomos",
+      "titular": "Autónomos: los mismos tramos de cotización en 2027",
+      "puntos": [
+        "Tramos y bases de 2025 y 2026; solo sube la base máxima de los dos más altos.",
+        "Tarifa plana para nuevas altas: 80 € al mes.",
+        "Pluriactividad: recuperas el 50 % de lo cotizado por encima de 18.138,72 € al año."
+      ],
+      "fuente": "BOE 16/12/2026 · Real Decreto-ley 46/2026 (convalidado)",
+      "fuentes_url": [
+        "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_046_2026.pdf",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26373",
+        "https://rtvc.es/congreso-convalida-cinco-decretos-subida-pensiones-2027-22-diciembre-2026/",
+        "https://www.seg-social.es/descarga/es/Tabla_Autonomo"
+      ],
+      "estado": "borrador (pendiente de aprobación de Miguel)",
+      "texto_instagram": "Empieza 2027 y, si eres autónomo, los tramos de tu cotización siguen siendo los mismos.\n\nEl Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre y convalidado por la Diputación Permanente del Congreso el 22 de diciembre, prorroga la cotización de los autónomos mientras no haya nuevos Presupuestos:\n\n1. Se mantienen las tablas de tramos de 2025 y 2026: tu base sigue dependiendo de los rendimientos netos que prevés tener. Solo se actualiza la base máxima de los dos tramos más altos (rendimientos netos de más de 4.050 € al mes). Ojo: aunque tu base sea la misma, la cuota sube algo porque el MEI pasa del 0,9 % al 1 %.\n2. La cuota reducida para quien se da de alta, la llamada tarifa plana, sigue en 80 € al mes.\n3. Si cotizas a la vez como asalariado y como autónomo (pluriactividad), puedes recuperar el 50 % de lo que tus cotizaciones por contingencias comunes superen 18.138,72 € en el año, con el límite del 50 % de lo que ingresaste como autónomo por esas contingencias.\n\nRecuerda que la base que eliges es provisional: después se regulariza con lo que realmente ganes.\n\n¿Quieres comprobar si estás en el tramo adecuado? Lo revisamos contigo.\n\nFeliz año nuevo.\n\n#Autónomos #SeguridadSocial #CuotaAutónomos #Arahal",
+      "texto_facebook": "Empieza 2027 y, si eres autónomo, los tramos de tu cotización siguen siendo los mismos.\n\nEl Real Decreto-ley 46/2026, publicado en el BOE el 16 de diciembre y convalidado por la Diputación Permanente del Congreso el 22 de diciembre, prorroga la cotización de los autónomos mientras no haya nuevos Presupuestos:\n\n1. Se mantienen las tablas de tramos de 2025 y 2026: tu base sigue dependiendo de los rendimientos netos que prevés tener. Solo se actualiza la base máxima de los dos tramos más altos (rendimientos netos de más de 4.050 € al mes). Ojo: aunque tu base sea la misma, la cuota sube algo porque el MEI pasa del 0,9 % al 1 %.\n2. La cuota reducida para quien se da de alta, la llamada tarifa plana, sigue en 80 € al mes.\n3. Si cotizas a la vez como asalariado y como autónomo (pluriactividad), puedes recuperar el 50 % de lo que tus cotizaciones por contingencias comunes superen 18.138,72 € en el año, con el límite del 50 % de lo que ingresaste como autónomo por esas contingencias.\n\nRecuerda que la base que eliges es provisional: después se regulariza con lo que realmente ganes.\n\n¿Quieres comprobar si estás en el tramo adecuado? Lo revisamos contigo.\n\nFeliz año nuevo.\n\nManaute · Abogados y asesores fiscales · Arahal",
+      "supervisor": "Corregido: titular (tramos de cotización, no de cuota), aviso de la subida del MEI, matices de tarifa plana y pluriactividad, Diputación Permanente."
+    }
+  ],
+  "nota": "Convalidación de los RDL 42/2026 y 46/2026 el 22/12/2026 por la Diputación Permanente: contrastada en prensa (RTVC, elDiario.es, Forbes); el acuerdo aún no se ha podido leer en el BOE."
+}

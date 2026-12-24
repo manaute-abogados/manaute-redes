@@ -160,6 +160,30 @@
     {
       "segundos": 21,
       "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Hogar",
+          "titulo": "El descuento del bono social de la luz sigue en enero"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Hasta el 31 de enero de 2027",
+          "lista": [
+            "Consumidor vulnerable: 42,5 % de descuento",
+            "Vulnerable severo: 57,5 % de descuento",
+            "Se pide a una comercializadora de referencia"
+          ],
+          "fuente": "Real Decreto-ley 49/2026, art. 17 · BOE 22/12/2026 · pendiente de convalidación"
+        }
+      },
+      "desde": "2026-12-28",
+      "hasta": "2027-01-10"
+    },
+    {
+      "segundos": 21,
+      "izq": {
         "bloque": "tiempo-hoy"
       },
       "der": {
@@ -353,6 +377,30 @@
       "segundos": 21,
       "desde": "2026-12-25",
       "hasta": "2027-01-22"
+    },
+    {
+      "segundos": 21,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Carburantes",
+          "titulo": "En enero, 20 céntimos menos de impuesto por litro de gasóleo"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Impuesto sobre Hidrocarburos",
+          "lista": [
+            "Gasóleo de uso general: 20 céntimos menos",
+            "Gasolina: 15 céntimos menos por litro",
+            "Solo para enero de 2027"
+          ],
+          "fuente": "Real Decreto-ley 49/2026, art. 1 · BOE 22/12/2026 · pendiente de convalidación"
+        }
+      },
+      "desde": "2026-12-28",
+      "hasta": "2027-01-10"
     },
     {
       "izq": {
