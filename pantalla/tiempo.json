@@ -1,17 +1,17 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-28T18:58",
+ "actualizado": "2026-12-28T20:13",
  "hoy": {
-  "temp": 15,
+  "temp": 12,
   "estado": "Nubes altas",
-  "icono": "sol-nubes",
+  "icono": "luna-nubes",
   "max": 19,
   "min": 6
  },
  "dias": [
   {
    "dia": "Martes",
-   "estado": "Nubes altas",
+   "estado": "Poco nuboso",
    "icono": "sol-nubes",
    "max": 19,
    "min": 5,
@@ -19,9 +19,9 @@
   },
   {
    "dia": "Miércoles",
-   "estado": "Nuboso con lluvia escasa",
+   "estado": "Muy nuboso con lluvia escasa",
    "icono": "lluvia",
-   "max": 17,
+   "max": 16,
    "min": 5,
    "lluvia": 65
   },
@@ -31,15 +31,15 @@
    "icono": "nubes",
    "max": 16,
    "min": 5,
-   "lluvia": 0
+   "lluvia": 15
   },
   {
    "dia": "Viernes",
-   "estado": "Despejado",
-   "icono": "sol",
+   "estado": "Poco nuboso",
+   "icono": "sol-nubes",
    "max": 15,
    "min": 2,
-   "lluvia": 5
+   "lluvia": 0
   }
  ]
 }
