@@ -31,6 +31,17 @@
     },
     {
       "izq": {
+        "video": "../publicaciones/2026-12-28/2026-12-28-guia-autonomo-o-sl-pantalla.mp4"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-28/2026-12-28-guia-autonomo-o-sl-qr.png"
+      },
+      "segundos": 53,
+      "desde": "2026-12-28",
+      "hasta": "2027-01-25"
+    },
+    {
+      "izq": {
         "video": "../publicaciones/2026-12-21/2026-12-22-cinco-numeros-pantalla.mp4"
       },
       "der": {
@@ -313,29 +324,6 @@
       },
       "hasta": "2027-01-08",
       "segundos": 21
-    },
-    {
-      "segundos": 21,
-      "izq": {
-        "texto": {
-          "fondo": "verde",
-          "antetitulo": "Actualidad · Autónomos",
-          "titulo": "Menos trámites con Hacienda en 2027"
-        }
-      },
-      "der": {
-        "texto": {
-          "fondo": "hueso",
-          "antetitulo": "Lo que cambia",
-          "lista": [
-            "IVA en una sola declaración anual, voluntario, hasta 85.000 €",
-            "Pago fraccionado del IRPF al 19 % si facturas menos de 250.000 €",
-            "Gastos de difícil justificación: del 5 % al 10 % (máx. 3.000 €)"
-          ],
-          "fuente": "Real Decreto-ley 43/2026 · BOE 25/11/2026 · pendiente de convalidación"
-        }
-      },
-      "hasta": "2026-12-27"
     },
     {
       "izq": {
