@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-30T02:26",
+ "actualizado": "2026-12-30T04:09",
  "hoy": {
-  "temp": 8,
+  "temp": 7,
   "estado": "Nubes altas",
   "icono": "luna-nubes",
   "max": 17,
