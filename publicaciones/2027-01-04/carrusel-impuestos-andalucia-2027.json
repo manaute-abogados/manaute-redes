@@ -1,0 +1,49 @@
+{
+  "prefijo": "2027-01-04-impuestos-andalucia-2027",
+  "dia": "2027-01-04",
+  "portada": {
+    "antetitulo": "Andalucía · Novedades fiscales",
+    "titular": "Menos IRPF y menos impuesto al comprar casa",
+    "subtitulo": "Cuatro cambios de la Ley del Presupuesto andaluz para 2027, publicada el 30 de diciembre.",
+    "nota": "Ley 5/2026, de 23 de diciembre (BOJA extraordinario n.º 25, de 30/12/2026)."
+  },
+  "diapositivas": [
+    {
+      "antetitulo": "IRPF · Renta 2026",
+      "titular": "Bajan los cuatro primeros tramos",
+      "texto": "La parte autonómica del IRPF baja 0,25 puntos hasta 60.000 € de base liquidable. Se aplica ya en la Renta de 2026, que presentarás en 2027.",
+      "destacado": "Hasta unos 135 € menos al año"
+    },
+    {
+      "antetitulo": "IRPF · Nueva deducción",
+      "titular": "Gafas y lentillas de tus hijos",
+      "texto": "15 % de lo que pagues por gafas graduadas, lentillas y líquidos de limpieza de los hijos por los que aplicas el mínimo familiar, con factura a tu nombre.",
+      "destacado": "Hasta 150 € por descendiente"
+    },
+    {
+      "antetitulo": "Compra de inmuebles",
+      "titular": "El tipo general baja al 6,75 %",
+      "texto": "Para compras de viviendas, locales o terrenos que no llevan IVA (normalmente, de segunda mano), desde el 1 de enero de 2027.",
+      "destacado": "Antes, 7 %"
+    },
+    {
+      "antetitulo": "Vivienda habitual",
+      "titular": "Tipos reducidos hasta 200.000 €",
+      "texto": "Vivienda habitual de hasta 200.000 € (antes, 150.000 €): 6 %, o 3,5 % si tienes menos de 35 años. Familias numerosas y discapacidad: 3,5 % hasta 300.000 € (antes, 250.000 €).",
+      "destacado": "6 % y 3,5 %"
+    }
+  ],
+  "cierre": {
+    "titular": "¿Vas a comprar casa este año?",
+    "texto": "Lo revisamos contigo antes de firmar."
+  },
+  "estado": "borrador (pendiente de aprobación de Miguel)",
+  "fuente": "Ley 5/2026, de 23 de diciembre, del Presupuesto de la Comunidad Autónoma de Andalucía para 2027 (BOJA extraordinario n.º 25, 30/12/2026)",
+  "fuentes_url": [
+    "https://www.juntadeandalucia.es/boja/2026/525/BOJA26-525-00092-17302-01_00348527.pdf",
+    "http://www.juntadeandalucia.es/boja/2026/525/1.html"
+  ],
+  "texto_instagram": "Si vives en Andalucía, pagarás algo menos de IRPF en tu Renta de 2026 y menos impuesto si compras una vivienda usada en 2027.\n\nLa Ley 5/2026 del Presupuesto andaluz para 2027, publicada en el BOJA el 30 de diciembre, trae estos cambios:\n\n1. IRPF: la parte autonómica baja 0,25 puntos en los cuatro primeros tramos, hasta 60.000 € de base liquidable. Se aplica ya en la Renta de 2026, la que se presenta en 2027: como máximo, unos 135 € menos al año.\n2. Nueva deducción por gafas graduadas, lentillas y líquidos de limpieza de los hijos por los que aplicas el mínimo por descendientes: 15 %, con un máximo de 150 € por cada uno y factura a tu nombre. También desde la Renta de 2026.\n3. Desde el 1 de enero de 2027, el Impuesto sobre Transmisiones Patrimoniales en la compra de inmuebles sin IVA (normalmente, de segunda mano) baja del 7 % al 6,75 %.\n4. Para tu vivienda habitual, el tipo del 6 % se aplica ya hasta 200.000 € de valor (antes, 150.000 €), igual que el del 3,5 % para menores de 35 años. Familias numerosas y personas con discapacidad: 3,5 % hasta 300.000 € (antes, 250.000 €).\n\n¿Vas a comprar casa? Lo revisamos contigo antes de firmar.\n\n#Andalucía #IRPF #Vivienda #Impuestos #Arahal",
+  "texto_facebook": "Si vives en Andalucía, pagarás algo menos de IRPF en tu Renta de 2026 y menos impuesto si compras una vivienda usada en 2027.\n\nLa Ley 5/2026 del Presupuesto andaluz para 2027, publicada en el BOJA el 30 de diciembre, trae estos cambios:\n\n1. IRPF: la parte autonómica baja 0,25 puntos en los cuatro primeros tramos, hasta 60.000 € de base liquidable. Se aplica ya en la Renta de 2026, la que se presenta en 2027: como máximo, unos 135 € menos al año.\n2. Nueva deducción por gafas graduadas, lentillas y líquidos de limpieza de los hijos por los que aplicas el mínimo por descendientes: 15 %, con un máximo de 150 € por cada uno y factura a tu nombre. También desde la Renta de 2026.\n3. Desde el 1 de enero de 2027, el Impuesto sobre Transmisiones Patrimoniales en la compra de inmuebles sin IVA (normalmente, de segunda mano) baja del 7 % al 6,75 %.\n4. Para tu vivienda habitual, el tipo del 6 % se aplica ya hasta 200.000 € de valor (antes, 150.000 €), igual que el del 3,5 % para menores de 35 años. Familias numerosas y personas con discapacidad: 3,5 % hasta 300.000 € (antes, 250.000 €).\n\n¿Vas a comprar casa? Lo revisamos contigo antes de firmar.\n\nManaute · Abogados y asesores fiscales · Arahal",
+  "supervisor": "Corregido: ahorro máximo (unos 135 €, por el mínimo personal), tipo del 3,5 % y límite anterior para familias numerosas y discapacidad, deducción ocular ligada al mínimo familiar."
+}

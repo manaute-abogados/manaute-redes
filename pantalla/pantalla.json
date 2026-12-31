@@ -195,6 +195,30 @@
     {
       "segundos": 21,
       "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Campo",
+          "titulo": "La ayuda extraordinaria al gasóleo agrícola sigue en enero"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Agricultores",
+          "lista": [
+            "Gasóleo agrícola comprado hasta el 31 de enero",
+            "Va incluida en la devolución del gasóleo (desde 1/4)",
+            "La gestiona la Agencia Tributaria"
+          ],
+          "fuente": "Real Decreto-ley 49/2026, art. 4 · BOE 22/12/2026 · pendiente de convalidación"
+        }
+      },
+      "desde": "2027-01-04",
+      "hasta": "2027-01-17"
+    },
+    {
+      "segundos": 21,
+      "izq": {
         "bloque": "tiempo-hoy"
       },
       "der": {
@@ -389,6 +413,30 @@
       },
       "desde": "2026-12-28",
       "hasta": "2027-01-10"
+    },
+    {
+      "segundos": 21,
+      "izq": {
+        "texto": {
+          "fondo": "verde",
+          "antetitulo": "Actualidad · Empresas",
+          "titulo": "Andalucía suspende tres impuestos ambientales desde enero"
+        }
+      },
+      "der": {
+        "texto": {
+          "fondo": "hueso",
+          "antetitulo": "Desde el 1 de enero de 2027",
+          "lista": [
+            "Bolsas de plástico de un solo uso",
+            "Emisión de gases a la atmósfera",
+            "Vertidos a las aguas litorales"
+          ],
+          "fuente": "Ley 5/2026, disp. adic. 27.ª · BOJA extraordinario n.º 25, 30/12/2026"
+        }
+      },
+      "desde": "2027-01-04",
+      "hasta": "2027-01-17"
     },
     {
       "izq": {
