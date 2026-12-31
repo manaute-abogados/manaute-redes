@@ -20,7 +20,7 @@ Prohibido subir documentos, nombres, datos o casos de clientes, ni nada del serv
 - Buffer, organización «Manaute Abogados»: `6b1283f48abbc9cf7e0707e7`
 - Canal Instagram @manauteabogados: `6b12a70a8541f09ecb41c568` (cuenta profesional, publicación automática)
 - Canal Facebook «Manaute Abogados SLP»: `6b12a6b18541f09ecb41c280`
-- Canal TikTok @manauteabogados: buscar su ID con `list_channels` (`service: tiktok`)
+- Canal TikTok @manauteabogados: `6b364a56ff36e1dda2587667` (publicación automática)
 - Horario: lunes, miércoles y viernes a las 9:30 (Europe/Madrid). Plan gratuito: máx. 10 programadas por canal.
 - Imágenes públicas: `https://raw.githubusercontent.com/manaute-abogados/manaute-redes/main/publicaciones/{SEMANA}/{ARCHIVO}`
 

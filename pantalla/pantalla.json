@@ -391,6 +391,17 @@
       "hasta": "2027-01-22"
     },
     {
+      "izq": {
+        "imagen": "../publicaciones/2026-12-28/2026-12-30-permisos-duelo-nacimiento.png"
+      },
+      "der": {
+        "imagen": "../publicaciones/2026-12-28/2027-01-01-cuota-autonomos-2027.png"
+      },
+      "segundos": 21,
+      "desde": "2027-01-01",
+      "hasta": "2027-01-29"
+    },
+    {
       "segundos": 21,
       "izq": {
         "texto": {
