@@ -52,7 +52,9 @@ def partir(d, texto, fuente, maximo):
     return lineas
 
 
-def generar(p, salida):
+def generar(p, salida=None, cortes=None):
+    """Crea la imagen. Si se pasa la lista «cortes», anota dónde acaba cada bloque (para animarla en el vídeo)."""
+    cortes = [] if cortes is None else cortes
     im = Image.new('RGBA', (W, H), HUESO + (255,))
     d = ImageDraw.Draw(im)
     util = W - 2 * MARGEN
@@ -80,6 +82,7 @@ def generar(p, salida):
     y += 56
     d.line([(MARGEN, y), (MARGEN + 90, y)], fill=VERDE, width=4)
     y += 30
+    cortes.append(y - 6)
 
     # Puntos (Inter Regular)
     fp = ImageFont.truetype(IN4, 36)
@@ -90,6 +93,7 @@ def generar(p, salida):
         for l in lineas:
             y += 52
             escribir(d, MARGEN + 44, y, l, fp, GRAFITO)
+        cortes.append(y + 16)
     if y > 1110:
         print(f"AVISO: '{p['archivo']}' tiene demasiado texto (y={y}); acórtalo.")
 
@@ -101,6 +105,8 @@ def generar(p, salida):
     firma = 'MANAUTE · ABOGADOS Y ASESORES FISCALES'
     escribir(d, W - MARGEN - ancho(d, firma, fm, 0.12), 1265, firma, fm, ARENA, 0.12)
 
+    if salida is None:
+        return im.convert('RGB')
     im.convert('RGB').save(salida, optimize=True)
     return salida
 

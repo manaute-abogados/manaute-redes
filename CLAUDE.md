@@ -2,7 +2,7 @@
 
 Este repositorio es el taller de las redes sociales del despacho de Miguel Manaute López
 (abogado, ICAS n.º 14846 · Plaza de la Corredera, 10 · 41600 Arahal, Sevilla).
-Aquí están el kit de marca, la herramienta que crea las imágenes y las publicaciones de cada semana.
+Aquí están el kit de marca, la música propia, las herramientas que crean las imágenes y los vídeos, y las publicaciones de cada semana.
 
 ## Regla de oro
 
@@ -12,7 +12,8 @@ que las aprueba se programan en la cola.
 
 ## Qué NO puede entrar nunca en este repositorio
 
-Es un repositorio **público**. Solo se guardan imágenes que se van a publicar y su ficha.
+Es un repositorio **público**. Solo se guardan imágenes y vídeos que se van a publicar, su ficha y la música propia.
+Prohibido subir música ajena, aunque se haya comprado su licencia.
 Prohibido subir documentos, nombres, datos o casos de clientes, ni nada del servidor del despacho.
 
 ## Datos fijos
@@ -22,11 +23,12 @@ Prohibido subir documentos, nombres, datos o casos de clientes, ni nada del serv
 - Canal Facebook «Manaute Abogados SLP»: `6b12a6b18541f09ecb41c280`
 - Canal TikTok @manauteabogados: `6b364a56ff36e1dda2587667` (publicación automática)
 - Horario: lunes, miércoles y viernes a las 9:30 (Europe/Madrid). Plan gratuito: máx. 10 programadas por canal.
-- Imágenes públicas: `https://raw.githubusercontent.com/manaute-abogados/manaute-redes/main/publicaciones/{SEMANA}/{ARCHIVO}`
+- Imágenes y vídeos públicos: `https://raw.githubusercontent.com/manaute-abogados/manaute-redes/main/publicaciones/{SEMANA}/{ARCHIVO}`
 
-## Proceso semanal (cinco funciones)
+## Proceso semanal
 
-La tarea programada se ejecuta los jueves por la tarde y prepara las tres publicaciones de la semana siguiente.
+La tarea programada se ejecuta los jueves y prepara las tres publicaciones de la semana siguiente.
+Orden de trabajo: selector → redacción → maquetación → director creativo → **director de sonido** → supervisión → coordinación.
 
 1. **Selector de noticias.** Busca novedades de los últimos 7–10 días y plazos próximos en materia fiscal,
    laboral, Seguridad Social y empresa, útiles para pymes, autónomos, agricultores y particulares de la comarca.
@@ -40,17 +42,21 @@ La tarea programada se ejecuta los jueves por la tarde y prepara las tres public
 3. **Maquetación.** Se rellena `publicaciones/{SEMANA}/ficha.json` (ver el formato en la semana 2026-12-07)
    y se ejecuta `python3 herramientas/generar_imagen.py publicaciones/{SEMANA}/ficha.json`.
    Si avisa de «demasiado texto», acortar los puntos. Revisar visualmente cada PNG antes de seguir.
-4. **Coordinación.** Subir la carpeta de la semana a `main`, comprobar que la URL raw de cada imagen
-   responde, y crear en Buffer tres borradores por publicación (Instagram, Facebook y TikTok) con la imagen por URL,
-   `saveToDraft: true`, `schedulingType: automatic`; Instagram con `metadata.instagram = {type: post, shouldShareToFeed: true}`
-   y Facebook con `metadata.facebook = {type: post}`. Texto alternativo de la imagen: titular + puntos.
-   En los carruseles se pasan todas las imágenes en orden en `assets` (una por diapositiva).
+4. **Coordinación.** Subir la carpeta de la semana a `main`, comprobar que la URL raw de cada vídeo responde, subirlo a Buffer
+   una sola vez con `upload_asset` (`url` = la raw, y esperar a que esté `ready`) y crear tres borradores por publicación
+   (Instagram, Facebook y TikTok) con ese vídeo, `saveToDraft: true` y `schedulingType: automatic`:
+   - `assets: [{video: {id, metadata: {thumbnailOffset: portada_ms, title: gancho de portada}}}]` (`portada_ms` lo imprime `generar_reel.py`).
+   - Instagram: `metadata.instagram = {type: reel, shouldShareToFeed: true, isAiGenerated: true}`.
+   - Facebook: `metadata.facebook = {type: reel}`.
+   - TikTok: `metadata.tiktok`, como se indica abajo, con `isAiGenerated: true`.
+   - Texto de las tres redes: añadir «Música creada con IA.» en un párrafo propio, antes de las etiquetas o de la firma
+     (si la pieza lleva también voz o imágenes con IA, un solo aviso que lo diga todo).
    **TikTok** (decisión de Miguel de 31/12/2026): todo lo que se publique en Instagram y Facebook, imágenes, carruseles
    y vídeos, se publica también en TikTok, con el mismo texto que Instagram, el mismo día y la misma hora, y con la
-   misma aprobación de Miguel. `metadata.tiktok`: `title` = gancho de portada; `isAiGenerated: true` si la pieza lleva imagen, vídeo o voz
-   hechos con IA; `isBrandOrganic: true` si promociona servicios del despacho (por ejemplo, una cita gratuita).
-   Si Buffer no admite el PNG en TikTok, usar una copia JPG de la misma imagen. Si el canal de TikTok no aparece
-   en Buffer, preparar Instagram y Facebook y avisar a Miguel de que falta TikTok.
+   misma aprobación de Miguel. `metadata.tiktok`: `title` = gancho de portada; `isAiGenerated: true` si la pieza lleva imagen, vídeo, voz
+   o música hechos con IA; `isBrandOrganic: true` si promociona servicios del despacho (por ejemplo, una cita gratuita).
+   Si el canal de TikTok no aparece en Buffer,
+   preparar Instagram y Facebook y avisar a Miguel de que falta TikTok.
 4 bis. **Director creativo (marketing en redes).** Antes de la supervisión, revisa cada pieza pensando en
    detener el scroll y que se entienda en 3 segundos, sin salirse nunca de la deontología ni del manual de marca:
    - **Formato según el contenido:** carrusel (`herramientas/generar_carrusel.py`) cuando hay 3–5 ideas o pasos;
@@ -63,6 +69,27 @@ La tarea programada se ejecuta los jueves por la tarde y prepara las tres public
    - **Cierre suave:** invitación a revisar el caso («Lo revisamos contigo»), sin presión, sin urgencias falsas,
      sin promesas ni comparaciones con otros despachos.
    - Comprueba cada PNG a tamaño real y en miniatura (cómo se ve en el feed) y corrige si algo no se lee.
+4 ter. **Director de sonido** (decisión de Miguel de 31/12/2026). Ninguna publicación sale muda: los carruseles y las imágenes
+   sueltas se convierten en vídeo vertical con música para todas las redes. Los PNG se siguen generando igual, porque los
+   usa la pantalla del escaparate.
+   - **Elegir la pieza** según el tema y el tono, con `python3 herramientas/director_sonido.py catalogo`:
+     `serena` (duelo, enfermedad, incapacidad, herencias, despidos y todo lo delicado), `cercana` (jubilación, familia, vivienda,
+     comunidades), `positiva` (ayudas, bajadas de impuestos, buenas noticias), `dinamica` (plazos y fechas límite reales),
+     `actualidad` (BOE, cotizaciones, normativa). Si un tema mezcla lo alegre y lo delicado (por ejemplo, permisos por
+     nacimiento y por duelo), manda lo delicado: `serena`. No repetir la pieza de la publicación anterior salvo que ninguna otra encaje.
+   - **Montar el vídeo** (necesita ffmpeg, numpy y Pillow): `python3 herramientas/generar_reel.py publicaciones/{SEMANA}/carrusel-xxx.json --pieza X`, o para una imagen
+     suelta `python3 herramientas/generar_reel.py publicaciones/{SEMANA}/ficha.json --dia AAAA-MM-DD --pieza X`. Los cambios de
+     diapositiva van a compás. Si un vídeo pasa de 45 s, acortar los textos.
+   - **Vídeos ya montados sin música** (con o sin voz): `python3 herramientas/director_sonido.py musicar ENTRADA.mp4 SALIDA.mp4 --pieza X`.
+     Con voz, la música baja sola por debajo; la voz siempre se tiene que entender.
+   - **Comprobar:** tiene que salir «SONIDO OK» (`director_sonido.py comprobar VIDEO.mp4`), y hay que mirar varios fotogramas del vídeo
+     (inicio, un paso de diapositiva y final). Se tiene que entender también sin sonido.
+   - **Anotar** en la ficha, por publicación: `"video"`, `"musica"` y `"portada_ms"`.
+   - **Derechos: solo música de `marca/musica/`** (propia; ver `marca/musica/LICENCIA.md`). Nunca canciones conocidas, audios de moda,
+     sonidos de otros usuarios ni resultados de `search_instagram_audio`: las licencias musicales de las redes para uso personal no cubren a un
+     despacho, y las bibliotecas comerciales de Meta y TikTok solo valen dentro de su propia red.
+   - Si falta un tono, se compone una pieza nueva con `herramientas/componer_musica.py` y Miguel la escucha antes de usarla.
+     Si hace falta otra fuente de música, preguntar antes a Miguel y guardar la licencia.
 5. **Supervisión.** Una revisión independiente (sin dar por bueno lo que dijo el redactor) vuelve a
    comprobar cada dato en la fuente y pasa esta lista. Si algo falla, se corrige o se descarta el tema.
 
@@ -79,12 +106,15 @@ La tarea programada se ejecuta los jueves por la tarde y prepara las tres public
 - [ ] No menciona clientes sin autorización escrita.
 - [ ] Sin fotografías de personas reales ni imágenes generadas que imiten personas o lugares reales.
 - [ ] Marca: colores, tipografías y sello según `marca/`; ninguna versión inventada del logotipo.
+- [ ] Sonido: el vídeo da «SONIDO OK», la pieza es de `marca/musica/` y su tono respeta el tema (nada alegre en duelo,
+      enfermedad o despidos; nada que meta prisa sin un plazo real).
+- [ ] Música, voz o imágenes hechas con IA: marcadas en Instagram y TikTok, y dichas en el texto.
 - [ ] Ortografía revisada (tildes, € con espacio: «1.500 €», porcentajes «10 %»).
 
 ## Ficha de revisión para Miguel
 
 Al terminar, enviar a Miguel un único mensaje breve con, por cada publicación:
-día y hora prevista · titular · texto de Instagram · enlace a la imagen · fuente oficial · «Supervisor: OK» o qué se corrigió.
+día y hora prevista · titular · texto de Instagram · enlace al vídeo · música elegida y por qué (media línea) · fuente oficial · «Supervisor: OK» o qué se corrigió.
 Terminar con: «Responde "Apruebo todo", o dime qué cambiar (por ejemplo: "cambia la 2: …")».
 
 ## Cuando Miguel aprueba
@@ -118,7 +148,7 @@ porque el marco de la ventana tapa el centro: nunca se pone una imagen o un text
 - Avisa a Miguel en la ficha de revisión, en una línea por noticia, de lo que ha entrado en la pantalla.
 
 **B. Publicaciones aprobadas.** Solo cuando Miguel aprueba (nunca antes), añadirlas a `pantalla.json`:
-carruseles por parejas de diapositivas (1|2, 3|4…; si sobra una, con `{"bloque": "instagram"}` al lado);
+siempre los PNG, nunca los vídeos: carruseles por parejas de diapositivas (1|2, 3|4…; si sobra una, con `{"bloque": "instagram"}` al lado);
 imágenes sueltas de dos en dos. Ruta de la imagen: `../publicaciones/{SEMANA}/{ARCHIVO}`.
 Fechas: `desde` = día en que se publica en redes, `hasta` = 4 semanas después.
 
