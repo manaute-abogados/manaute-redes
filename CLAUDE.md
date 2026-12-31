@@ -20,6 +20,7 @@ Prohibido subir documentos, nombres, datos o casos de clientes, ni nada del serv
 - Buffer, organización «Manaute Abogados»: `6b1283f48abbc9cf7e0707e7`
 - Canal Instagram @manauteabogados: `6b12a70a8541f09ecb41c568` (cuenta profesional, publicación automática)
 - Canal Facebook «Manaute Abogados SLP»: `6b12a6b18541f09ecb41c280`
+- Canal TikTok @manauteabogados: buscar su ID con `list_channels` (`service: tiktok`)
 - Horario: lunes, miércoles y viernes a las 9:30 (Europe/Madrid). Plan gratuito: máx. 10 programadas por canal.
 - Imágenes públicas: `https://raw.githubusercontent.com/manaute-abogados/manaute-redes/main/publicaciones/{SEMANA}/{ARCHIVO}`
 
@@ -40,10 +41,16 @@ La tarea programada se ejecuta los jueves por la tarde y prepara las tres public
    y se ejecuta `python3 herramientas/generar_imagen.py publicaciones/{SEMANA}/ficha.json`.
    Si avisa de «demasiado texto», acortar los puntos. Revisar visualmente cada PNG antes de seguir.
 4. **Coordinación.** Subir la carpeta de la semana a `main`, comprobar que la URL raw de cada imagen
-   responde, y crear en Buffer dos borradores por publicación (Instagram y Facebook) con la imagen por URL,
+   responde, y crear en Buffer tres borradores por publicación (Instagram, Facebook y TikTok) con la imagen por URL,
    `saveToDraft: true`, `schedulingType: automatic`; Instagram con `metadata.instagram = {type: post, shouldShareToFeed: true}`
    y Facebook con `metadata.facebook = {type: post}`. Texto alternativo de la imagen: titular + puntos.
    En los carruseles se pasan todas las imágenes en orden en `assets` (una por diapositiva).
+   **TikTok** (decisión de Miguel de 31/12/2026): todo lo que se publique en Instagram y Facebook, imágenes, carruseles
+   y vídeos, se publica también en TikTok, con el mismo texto que Instagram, el mismo día y la misma hora, y con la
+   misma aprobación de Miguel. `metadata.tiktok`: `title` = gancho de portada; `isAiGenerated: true` si la pieza lleva imagen, vídeo o voz
+   hechos con IA; `isBrandOrganic: true` si promociona servicios del despacho (por ejemplo, una cita gratuita).
+   Si Buffer no admite el PNG en TikTok, usar una copia JPG de la misma imagen. Si el canal de TikTok no aparece
+   en Buffer, preparar Instagram y Facebook y avisar a Miguel de que falta TikTok.
 4 bis. **Director creativo (marketing en redes).** Antes de la supervisión, revisa cada pieza pensando en
    detener el scroll y que se entienda en 3 segundos, sin salirse nunca de la deontología ni del manual de marca:
    - **Formato según el contenido:** carrusel (`herramientas/generar_carrusel.py`) cuando hay 3–5 ideas o pasos;
