@@ -1,5 +1,7 @@
 """Convierte una publicación (carrusel o imagen suelta) en un vídeo vertical 1080x1920 con música.
 
+Uso habitual: añadir --sin-musica en lugar de --pieza; la canción se pone en Buffer (CLAUDE.md, 4 ter).
+
 Uso:
     python3 herramientas/generar_reel.py publicaciones/SEMANA/carrusel-xxx.json --pieza positiva
     python3 herramientas/generar_reel.py publicaciones/SEMANA/ficha.json --dia AAAA-MM-DD --pieza cercana
@@ -56,7 +58,9 @@ def suave(x):
 
 
 def montar(diapos, salida, nombre):
-    p = ds.pieza(nombre); medio, tiempo = p['compas'] / 2, p['tiempo']
+    # sin música: pista en silencio y un pulso de 100 por minuto, solo para ordenar los tiempos
+    p = ds.pieza(nombre) if nombre else dict(tiempo=.6, compas=2.4)
+    medio, tiempo = p['compas'] / 2, p['tiempo']
     # duración de cada diapositiva según las palabras que hay que leer, en medios compases
     if len(diapos) == 1:
         dur = [math.ceil(max(9, 1.2 + diapos[0][2] / 4.0) / medio)]
@@ -84,7 +88,11 @@ def montar(diapos, salida, nombre):
         return f
     cuadro.clave = cuadro.ult = None
 
-    wav = salida + '.musica.wav'; ds.guardar_wav(ds.banda(p, total, ini[1:-1]), wav)
+    wav = salida + '.musica.wav'; 
+    if nombre:
+        ds.guardar_wav(ds.banda(p, total, ini[1:-1]), wav)
+    else:
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-t', f'{total:.3f}', '-i', 'anullsrc=r=44100:cl=stereo', wav], check=True)
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-i', wav, '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19',
                            '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '192k', '-shortest',
@@ -101,8 +109,9 @@ def montar(diapos, salida, nombre):
     if ff.wait(): sys.exit('ffmpeg ha fallado')
     os.remove(wav)
     listo = (max(ent[0]) + .5) if ent[0] else 1.0
-    print(salida); print(f'música: {nombre} · {total:.1f} s · portada_ms: {int(min(listo, ini[1] - .4) * 1000)}')
-    ds.comprobar([salida])
+    print(salida); print(f'música: {nombre or "ninguna (se añade en Buffer)"} · {total:.1f} s · portada_ms: {int(min(listo, ini[1] - .4) * 1000)}')
+    if nombre:
+        ds.comprobar([salida])
 
 
 if __name__ == '__main__':
@@ -110,8 +119,10 @@ if __name__ == '__main__':
     def opcion(o):
         if o not in a: return None
         i = a.index(o); v = a[i + 1]; del a[i:i + 2]; return v
+    muda = '--sin-musica' in a
+    if muda: a.remove('--sin-musica')
     nombre, dia = opcion('--pieza'), opcion('--dia')
-    if not nombre or not a: sys.exit(__doc__)
+    if bool(nombre) == muda or not a: sys.exit(__doc__)
     if a[0].endswith('.json'):
         diapos, salida = desde_ficha(a[0], dia) if dia else desde_carrusel(a[0])
     else:

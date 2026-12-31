@@ -1,25 +1,66 @@
 {
-  "_nota": "Fonoteca propia de MANAUTE. El director de sonido solo puede usar piezas de esta lista. bpm, compases, arranque y bucle los lee herramientas/director_sonido.py: no cambiarlos a mano.",
+  "descartada": true,
+  "_nota": "Miguel descartó esta música el 31/12/2026. No usarla. La música se toma de la Colección de sonidos de Meta a través de Buffer (ver CLAUDE.md, 4 ter).",
   "piezas": [
-    {"pieza": "serena", "archivo": "manaute-serena.m4a", "bpm": 72, "compases": 20, "arranque": 0, "bucle": 8, "efectos": false,
-     "caracter": "Sobria y tranquila: piano, después viola y chelo.",
-     "para": "Duelo, enfermedad, incapacidad, dependencia, herencias, despidos, separaciones y cualquier asunto delicado.",
-     "no_para": "Ayudas, buenas noticias o plazos."},
-    {"pieza": "cercana", "archivo": "manaute-cercana.m4a", "bpm": 88, "compases": 24, "arranque": 8, "bucle": 8, "efectos": true,
-     "caracter": "Cálida y amable: piano, contrabajo, arpa y percusión muy suave.",
-     "para": "Jubilación, pensiones, familia, vivienda, comunidades de vecinos y consejos a particulares.",
-     "no_para": "Asuntos de duelo o enfermedad."},
-    {"pieza": "positiva", "archivo": "manaute-positiva.m4a", "bpm": 108, "compases": 32, "arranque": 4, "bucle": 8, "efectos": true,
-     "caracter": "Alegre y ligera: marimba, cuerdas en pizzicato y campanillas.",
-     "para": "Ayudas, subvenciones, bajadas de impuestos, nuevos autónomos y buenas noticias.",
-     "no_para": "Sanciones, embargos, subidas de cuotas o asuntos delicados."},
-    {"pieza": "dinamica", "archivo": "manaute-dinamica.m4a", "bpm": 116, "compases": 32, "arranque": 8, "bucle": 8, "efectos": true,
-     "caracter": "Con pulso: cuerdas en pizzicato, piano y bombo.",
-     "para": "Plazos, fechas límite, inspecciones y cambios que obligan a actuar.",
-     "no_para": "Asuntos delicados. No usarla para meter prisa sin un plazo real."},
-    {"pieza": "actualidad", "archivo": "manaute-actualidad.m4a", "bpm": 100, "compases": 28, "arranque": 8, "bucle": 8, "efectos": true,
-     "caracter": "Neutra e informativa: piano con pulso, marimba y contrabajo.",
-     "para": "Novedades del BOE y del BOJA, cotizaciones, normativa laboral y fiscal, noticias para empresas.",
-     "no_para": "Asuntos de duelo o enfermedad."}
+    {
+      "pieza": "serena",
+      "archivo": "manaute-serena.m4a",
+      "bpm": 72,
+      "compases": 20,
+      "arranque": 0,
+      "bucle": 8,
+      "efectos": false,
+      "caracter": "Sobria y tranquila: piano, después viola y chelo.",
+      "para": "Duelo, enfermedad, incapacidad, dependencia, herencias, despidos, separaciones y cualquier asunto delicado.",
+      "no_para": "Ayudas, buenas noticias o plazos."
+    },
+    {
+      "pieza": "cercana",
+      "archivo": "manaute-cercana.m4a",
+      "bpm": 88,
+      "compases": 24,
+      "arranque": 8,
+      "bucle": 8,
+      "efectos": true,
+      "caracter": "Cálida y amable: piano, contrabajo, arpa y percusión muy suave.",
+      "para": "Jubilación, pensiones, familia, vivienda, comunidades de vecinos y consejos a particulares.",
+      "no_para": "Asuntos de duelo o enfermedad."
+    },
+    {
+      "pieza": "positiva",
+      "archivo": "manaute-positiva.m4a",
+      "bpm": 108,
+      "compases": 32,
+      "arranque": 4,
+      "bucle": 8,
+      "efectos": true,
+      "caracter": "Alegre y ligera: marimba, cuerdas en pizzicato y campanillas.",
+      "para": "Ayudas, subvenciones, bajadas de impuestos, nuevos autónomos y buenas noticias.",
+      "no_para": "Sanciones, embargos, subidas de cuotas o asuntos delicados."
+    },
+    {
+      "pieza": "dinamica",
+      "archivo": "manaute-dinamica.m4a",
+      "bpm": 116,
+      "compases": 32,
+      "arranque": 8,
+      "bucle": 8,
+      "efectos": true,
+      "caracter": "Con pulso: cuerdas en pizzicato, piano y bombo.",
+      "para": "Plazos, fechas límite, inspecciones y cambios que obligan a actuar.",
+      "no_para": "Asuntos delicados. No usarla para meter prisa sin un plazo real."
+    },
+    {
+      "pieza": "actualidad",
+      "archivo": "manaute-actualidad.m4a",
+      "bpm": 100,
+      "compases": 28,
+      "arranque": 8,
+      "bucle": 8,
+      "efectos": true,
+      "caracter": "Neutra e informativa: piano con pulso, marimba y contrabajo.",
+      "para": "Novedades del BOE y del BOJA, cotizaciones, normativa laboral y fiscal, noticias para empresas.",
+      "no_para": "Asuntos de duelo o enfermedad."
+    }
   ]
 }

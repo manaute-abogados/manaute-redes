@@ -26,6 +26,8 @@ def catalogo():
 
 
 def pieza(nombre):
+    if json.load(open(os.path.join(MUSICA, 'catalogo.json'), encoding='utf-8')).get('descartada'):
+        sys.exit('Miguel descartó la fonoteca propia (31/12/2026). Usa generar_reel.py --sin-musica y la música de Instagram en Buffer.')
     c = catalogo()
     if nombre not in c:
         sys.exit(f"La pieza «{nombre}» no está en la fonoteca. Opciones: {', '.join(c)}")

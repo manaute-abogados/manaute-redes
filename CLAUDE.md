@@ -12,7 +12,7 @@ que las aprueba se programan en la cola.
 
 ## Qué NO puede entrar nunca en este repositorio
 
-Es un repositorio **público**. Solo se guardan imágenes y vídeos que se van a publicar, su ficha y la música propia.
+Es un repositorio **público**. Solo se guardan imágenes y vídeos que se van a publicar, y su ficha.
 Prohibido subir música ajena, aunque se haya comprado su licencia.
 Prohibido subir documentos, nombres, datos o casos de clientes, ni nada del servidor del despacho.
 
@@ -42,15 +42,12 @@ Orden de trabajo: selector → redacción → maquetación → director creativo
 3. **Maquetación.** Se rellena `publicaciones/{SEMANA}/ficha.json` (ver el formato en la semana 2026-12-07)
    y se ejecuta `python3 herramientas/generar_imagen.py publicaciones/{SEMANA}/ficha.json`.
    Si avisa de «demasiado texto», acortar los puntos. Revisar visualmente cada PNG antes de seguir.
-4. **Coordinación.** Subir la carpeta de la semana a `main`, comprobar que la URL raw de cada vídeo responde, subirlo a Buffer
-   una sola vez con `upload_asset` (`url` = la raw, y esperar a que esté `ready`) y crear tres borradores por publicación
-   (Instagram, Facebook y TikTok) con ese vídeo, `saveToDraft: true` y `schedulingType: automatic`:
-   - `assets: [{video: {id, metadata: {thumbnailOffset: portada_ms, title: gancho de portada}}}]` (`portada_ms` lo imprime `generar_reel.py`).
-   - Instagram: `metadata.instagram = {type: reel, shouldShareToFeed: true, isAiGenerated: true}`.
-   - Facebook: `metadata.facebook = {type: reel}`.
-   - TikTok: `metadata.tiktok`, como se indica abajo, con `isAiGenerated: true`.
-   - Texto de las tres redes: añadir «Música creada con IA.» en un párrafo propio, antes de las etiquetas o de la firma
-     (si la pieza lleva también voz o imágenes con IA, un solo aviso que lo diga todo).
+4. **Coordinación.** Subir la carpeta de la semana a `main`, comprobar que la URL raw de cada archivo responde, subir a Buffer los
+   archivos con `upload_asset` y crear tres borradores por publicación (`saveToDraft: true`, `schedulingType: automatic`):
+   - Instagram: el vídeo, con `thumbnailOffset` = `portada_ms`, y `metadata.instagram = {type: reel, shouldShareToFeed: true, audio: canción}`.
+   - Facebook: la imagen o todas las del carrusel en orden, `metadata.facebook = {type: post}`, con texto alternativo (titular + puntos).
+   - TikTok: las mismas imágenes que Facebook.
+   - Si algo lleva imagen, vídeo, voz o música hechos con IA: `isAiGenerated: true` en Instagram y TikTok, y decirlo en el texto.
    **TikTok** (decisión de Miguel de 31/12/2026): todo lo que se publique en Instagram y Facebook, imágenes, carruseles
    y vídeos, se publica también en TikTok, con el mismo texto que Instagram, el mismo día y la misma hora, y con la
    misma aprobación de Miguel. `metadata.tiktok`: `title` = gancho de portada; `isAiGenerated: true` si la pieza lleva imagen, vídeo, voz
@@ -69,27 +66,22 @@ Orden de trabajo: selector → redacción → maquetación → director creativo
    - **Cierre suave:** invitación a revisar el caso («Lo revisamos contigo»), sin presión, sin urgencias falsas,
      sin promesas ni comparaciones con otros despachos.
    - Comprueba cada PNG a tamaño real y en miniatura (cómo se ve en el feed) y corrige si algo no se lee.
-4 ter. **Director de sonido** (decisión de Miguel de 31/12/2026). Ninguna publicación sale muda: los carruseles y las imágenes
-   sueltas se convierten en vídeo vertical con música para todas las redes. Los PNG se siguen generando igual, porque los
-   usa la pantalla del escaparate.
-   - **Elegir la pieza** según el tema y el tono, con `python3 herramientas/director_sonido.py catalogo`:
-     `serena` (duelo, enfermedad, incapacidad, herencias, despidos y todo lo delicado), `cercana` (jubilación, familia, vivienda,
-     comunidades), `positiva` (ayudas, bajadas de impuestos, buenas noticias), `dinamica` (plazos y fechas límite reales),
-     `actualidad` (BOE, cotizaciones, normativa). Si un tema mezcla lo alegre y lo delicado (por ejemplo, permisos por
-     nacimiento y por duelo), manda lo delicado: `serena`. No repetir la pieza de la publicación anterior salvo que ninguna otra encaje.
-   - **Montar el vídeo** (necesita ffmpeg, numpy y Pillow): `python3 herramientas/generar_reel.py publicaciones/{SEMANA}/carrusel-xxx.json --pieza X`, o para una imagen
-     suelta `python3 herramientas/generar_reel.py publicaciones/{SEMANA}/ficha.json --dia AAAA-MM-DD --pieza X`. Los cambios de
-     diapositiva van a compás. Si un vídeo pasa de 45 s, acortar los textos.
-   - **Vídeos ya montados sin música** (con o sin voz): `python3 herramientas/director_sonido.py musicar ENTRADA.mp4 SALIDA.mp4 --pieza X`.
-     Con voz, la música baja sola por debajo; la voz siempre se tiene que entender.
-   - **Comprobar:** tiene que salir «SONIDO OK» (`director_sonido.py comprobar VIDEO.mp4`), y hay que mirar varios fotogramas del vídeo
-     (inicio, un paso de diapositiva y final). Se tiene que entender también sin sonido.
-   - **Anotar** en la ficha, por publicación: `"video"`, `"musica"` y `"portada_ms"`.
-   - **Derechos: solo música de `marca/musica/`** (propia; ver `marca/musica/LICENCIA.md`). Nunca canciones conocidas, audios de moda,
-     sonidos de otros usuarios ni resultados de `search_instagram_audio`: las licencias musicales de las redes para uso personal no cubren a un
-     despacho, y las bibliotecas comerciales de Meta y TikTok solo valen dentro de su propia red.
-   - Si falta un tono, se compone una pieza nueva con `herramientas/componer_musica.py` y Miguel la escucha antes de usarla.
-     Si hace falta otra fuente de música, preguntar antes a Miguel y guardar la licencia.
+4 ter. **Director de sonido** (decisión de Miguel de 31/12/2026: empezar con la biblioteca gratuita de Instagram; la música
+   propia de `marca/musica/` quedó DESCARTADA y no se usa).
+   - **Instagram: vídeo con canción.** Montar el vídeo sin música: `python3 herramientas/generar_reel.py publicaciones/{SEMANA}/carrusel-xxx.json --sin-musica`,
+     o `python3 herramientas/generar_reel.py publicaciones/{SEMANA}/ficha.json --dia AAAA-MM-DD --sin-musica`. Mirar varios fotogramas. Si pasa de 45 s, acortar.
+   - **Elegir la canción** con `search_instagram_audio` (canal de Instagram). SOLO resultados con `type: "music"` (Colección de sonidos de
+     Meta, libre de derechos). NUNCA `originalSound`: son audios de otros usuarios. Mejor versiones «(Instrumental)».
+     Tono según el tema: sobrio en duelo, enfermedad, despidos o herencias; cálido en jubilación y familia; alegre en ayudas y bajadas
+     de impuestos; con ritmo en plazos reales. No repetir la canción de la publicación anterior.
+   - **Miguel la escucha antes:** proponer 2 opciones por publicación con su enlace `https://www.instagram.com/reels/audio/{audioId}/`.
+     Claude no puede oír música: decirlo y no describir cómo suena una canción si no consta.
+   - **Ponerla en Buffer:** `metadata.instagram.audio` = el resultado de la búsqueda sin cambios (`videoVolume: 0` si el vídeo no tiene voz;
+     con voz, `audioVolume` 15–20). Instagram decide qué parte de la canción suena.
+   - **Facebook y TikTok:** Buffer no puede añadirles música. Llevan las imágenes o el carrusel de siempre. Las canciones de Meta no se pueden
+     usar en TikTok. TikTok tiene su biblioteca comercial gratuita, pero la canción se elige a mano en la aplicación; solo
+     si Miguel lo pide, `schedulingType: notification` en TikTok para que la añada y publique desde el móvil.
+   - **Anotar** en la ficha: `"video"`, `"portada_ms"` y `"musica"` (título, artista y audioId).
 5. **Supervisión.** Una revisión independiente (sin dar por bueno lo que dijo el redactor) vuelve a
    comprobar cada dato en la fuente y pasa esta lista. Si algo falla, se corrige o se descarta el tema.
 
@@ -106,15 +98,15 @@ Orden de trabajo: selector → redacción → maquetación → director creativo
 - [ ] No menciona clientes sin autorización escrita.
 - [ ] Sin fotografías de personas reales ni imágenes generadas que imiten personas o lugares reales.
 - [ ] Marca: colores, tipografías y sello según `marca/`; ninguna versión inventada del logotipo.
-- [ ] Sonido: el vídeo da «SONIDO OK», la pieza es de `marca/musica/` y su tono respeta el tema (nada alegre en duelo,
-      enfermedad o despidos; nada que meta prisa sin un plazo real).
+- [ ] Sonido: la canción es `type: music` de la búsqueda de Instagram, solo se usa en Instagram y encaja con el tema
+      (nada alegre en duelo, enfermedad o despidos).
 - [ ] Música, voz o imágenes hechas con IA: marcadas en Instagram y TikTok, y dichas en el texto.
 - [ ] Ortografía revisada (tildes, € con espacio: «1.500 €», porcentajes «10 %»).
 
 ## Ficha de revisión para Miguel
 
 Al terminar, enviar a Miguel un único mensaje breve con, por cada publicación:
-día y hora prevista · titular · texto de Instagram · enlace al vídeo · música elegida y por qué (media línea) · fuente oficial · «Supervisor: OK» o qué se corrigió.
+día y hora prevista · titular · texto de Instagram · enlace al vídeo · dos canciones para elegir, con enlace para escucharlas · fuente oficial · «Supervisor: OK» o qué se corrigió.
 Terminar con: «Responde "Apruebo todo", o dime qué cambiar (por ejemplo: "cambia la 2: …")».
 
 ## Cuando Miguel aprueba
