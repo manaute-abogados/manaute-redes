@@ -1,8 +1,8 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-31T06:16",
+ "actualizado": "2026-12-31T07:13",
  "hoy": {
-  "temp": 8,
+  "temp": 7,
   "estado": "Niebla ",
   "icono": "niebla",
   "max": 16,
