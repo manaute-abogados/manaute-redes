@@ -125,7 +125,7 @@
       },
       "segundos": 25,
       "desde": "2026-12-12",
-      "hasta": "2027-02-06"
+      "hasta": "2027-01-03"
     },
     {
       "izq": {
@@ -136,7 +136,7 @@
       },
       "segundos": 25,
       "desde": "2026-12-12",
-      "hasta": "2027-02-06"
+      "hasta": "2027-01-03"
     },
     {
       "izq": {
@@ -147,7 +147,7 @@
       },
       "segundos": 25,
       "desde": "2026-12-12",
-      "hasta": "2027-02-06"
+      "hasta": "2027-01-03"
     },
     {
       "izq": {
@@ -158,7 +158,7 @@
       },
       "segundos": 25,
       "desde": "2026-12-12",
-      "hasta": "2027-02-06"
+      "hasta": "2027-01-03"
     },
     {
       "izq": {
@@ -169,7 +169,7 @@
       },
       "segundos": 25,
       "desde": "2026-12-12",
-      "hasta": "2027-02-06"
+      "hasta": "2027-01-03"
     },
     {
       "izq": {
@@ -380,7 +380,7 @@
       "der": {
         "imagen": "../publicaciones/2026-12-07/2026-12-09-renuncia-modulos-2027.png"
       },
-      "hasta": "2027-01-08",
+      "hasta": "2027-01-03",
       "segundos": 21
     },
     {
@@ -390,7 +390,7 @@
       "der": {
         "bloque": "instagram"
       },
-      "hasta": "2027-01-08",
+      "hasta": "2027-01-03",
       "segundos": 21
     },
     {
@@ -400,7 +400,7 @@
       "der": {
         "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-2.png"
       },
-      "hasta": "2027-01-06",
+      "hasta": "2027-01-03",
       "segundos": 21
     },
     {
@@ -410,7 +410,7 @@
       "der": {
         "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-4.png"
       },
-      "hasta": "2027-01-06",
+      "hasta": "2027-01-03",
       "segundos": 21
     },
     {
@@ -420,7 +420,7 @@
       "der": {
         "imagen": "../publicaciones/2026-12-21/2026-12-21-cestas-navidad-6.png"
       },
-      "hasta": "2027-01-06",
+      "hasta": "2027-01-03",
       "segundos": 21
     },
     {
