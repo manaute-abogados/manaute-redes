@@ -75,6 +75,7 @@ var TIEMPO = null;
 (function(){
   var esc = document.getElementById('esc'), marco = document.getElementById('marco');
   var cfg = null, lista = [], i = -1, temporizador = null, ultimaCarga = 0;
+  var actual = null, proxima = null, ultimoPaso = Date.now(), ultimaRecarga = Date.now();
 
   function escapar(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 
@@ -155,7 +156,7 @@ var TIEMPO = null;
     if (p.imagen){
       clase += ' img'; estilo += 'background-image:url(\'' + encodeURI(p.imagen) + '\');';
     } else if (p.video){
-      clase += ' verde'; html = '<video class="vid" src="' + encodeURI(p.video) + '" muted autoplay loop playsinline></video>';
+      clase += ' verde'; html = '<video class="vid" src="' + encodeURI(p.video) + '" muted loop playsinline preload="none"></video>';
     } else if (p.bloque){
       var b = bloque(p.bloque); if (!b) return null; if (b.verde) clase += ' verde'; html = b.html;
     } else if (p.texto){
@@ -180,29 +181,54 @@ var TIEMPO = null;
     lista = (c.diapositivas || []).filter(function(s){
       return (!s.desde || s.desde <= d) && (!s.hasta || s.hasta >= d);
     });
-    var viejas = esc.querySelectorAll('.d');
-    for (var k = 0; k < viejas.length; k++) esc.removeChild(viejas[k]);
-    lista = lista.filter(function(s){
+    // Solo se guarda el código de cada diapositiva. En la página hay como mucho tres a la vez
+    // (la que sale, la que se ve y la siguiente) y nunca dos vídeos en marcha: la pantalla tiene poca memoria.
+    lista = lista.map(function(s){
       var a = panel(s.izq || {}, 0, izqW), b = panel(s.der || {}, derX, derW);
-      if (a === null || b === null) return false;
-      var div = document.createElement('div'); div.className = 'd';
-      div.innerHTML = a + b;
-      esc.insertBefore(div, marco);
-      return true;
-    });
+      return (a === null || b === null) ? null : { html: a + b, segundos: s.segundos };
+    }).filter(function(s){ return s; });
+    if (proxima) { quitar(proxima.div); proxima = null; }
     i = -1; siguiente();
   }
 
+  function crear(n){
+    var div = document.createElement('div'); div.className = 'd';
+    div.innerHTML = lista[n].html;
+    esc.insertBefore(div, marco);
+    return div;
+  }
+
+  function quitar(div){
+    var vs = div.getElementsByTagName('video');
+    for (var v = 0; v < vs.length; v++){ try { vs[v].pause(); vs[v].removeAttribute('src'); vs[v].load(); } catch(e){} }
+    if (div.parentNode) div.parentNode.removeChild(div);
+  }
+
   function siguiente(){
-    clearTimeout(temporizador);
-    var ds = esc.querySelectorAll('.d'); if (!ds.length) return;
-    if (i >= 0 && ds[i]) ds[i].className = 'd';
-    i = (i + 1) % ds.length;
-    // Al terminar una vuelta completa, mira si hay contenido nuevo.
-    if (i === 0 && Date.now() - ultimaCarga > ((cfg && cfg.recargarMinutos) || 60) * 60000) { cargar(); return; }
-    ds[i].className = 'd on';
-    var vs = ds[i].getElementsByTagName('video'); for (var v = 0; v < vs.length; v++){ try { vs[v].currentTime = 0; vs[v].play(); } catch(e){} }
-    temporizador = setTimeout(siguiente, ((lista[i] && lista[i].segundos) || (cfg && cfg.segundos) || 12) * 1000);
+    clearTimeout(temporizador); ultimoPaso = Date.now();
+    if (!lista.length) return;
+    var n = (i + 1) % lista.length;
+    // Al terminar una vuelta completa, mira si hay contenido nuevo (mientras, sigue viéndose la última).
+    if (i >= 0 && n === 0 && Date.now() - ultimaCarga > ((cfg && cfg.recargarMinutos) || 60) * 60000) { cargar(); return; }
+    i = n;
+    var vieja = actual;
+    actual = (proxima && proxima.n === n) ? proxima.div : crear(n);
+    proxima = null;
+    if (vieja){
+      var pv = vieja.getElementsByTagName('video'); for (var k = 0; k < pv.length; k++){ try { pv[k].pause(); } catch(e){} }
+      vieja.className = 'd'; setTimeout(function(){ quitar(vieja); }, 1500);
+    }
+    actual.offsetWidth; // para que se aplique la transición
+    actual.className = 'd on';
+    var visible = actual;
+    var vs = visible.getElementsByTagName('video');
+    for (var v = 0; v < vs.length; v++){ try { var pr = vs[v].play(); if (pr && pr['catch']) pr['catch'](function(){}); } catch(e){} }
+    // Prepara la siguiente con tiempo para que las imágenes ya estén descargadas.
+    setTimeout(function(){
+      if (actual !== visible || proxima || lista.length < 2) return;
+      var m = (n + 1) % lista.length; proxima = { n: m, div: crear(m) };
+    }, 5000);
+    temporizador = setTimeout(siguiente, (lista[i].segundos || (cfg && cfg.segundos) || 12) * 1000);
   }
 
   function cargarTiempo(despues){
@@ -230,8 +256,20 @@ var TIEMPO = null;
   document.addEventListener('keydown', function(e){ if (e.keyCode === 39 || e.keyCode === 32) siguiente(); });
   esc.addEventListener('click', siguiente);
   escalar(); modo(); cargar();
-  // Recarga completa de madrugada para mantener la pantalla fresca.
-  setInterval(function(){ var h = new Date(); if (h.getHours() === 4 && h.getMinutes() < 5) location.reload(); }, 300000);
+  // Recarga completa de madrugada, SOLO si la página responde bien en ese momento. Si se recargara sin
+  // internet, la pantalla se quedaría en blanco; así sigue con lo que tiene y lo vuelve a intentar.
+  function recargarSiHayConexion(){
+    var z = new XMLHttpRequest();
+    z.open('GET', location.pathname + '?v=' + Date.now(), true); z.timeout = 20000;
+    z.onload = function(){ if (z.status === 200 && z.responseText.indexOf('id="esc"') > 0) location.reload(); };
+    try { z.send(); } catch(e){}
+  }
+  setInterval(function(){
+    var h = new Date().getHours();
+    if (h >= 4 && h < 7 && Date.now() - ultimaRecarga > 4*3600000) recargarSiHayConexion();
+  }, 300000);
+  // Vigilante: si el pase de diapositivas se para más de 5 minutos, lo vuelve a arrancar.
+  setInterval(function(){ if (Date.now() - ultimoPaso > 300000) construir(RESERVA); }, 60000);
 })();
 </script>
 </body>

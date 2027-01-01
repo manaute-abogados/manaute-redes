@@ -7,7 +7,7 @@ Página que muestra en bucle la pantalla LG 55XS4J-B del escaparate del despacho
 - Comprobar la franja del marco desde la calle: añadir `#ajuste` (se pinta en rojo).
 
 El contenido está en `pantalla.json`. La página lo vuelve a leer en cada vuelta (como mucho cada hora)
-y se recarga sola de madrugada. Si no hay conexión, sigue con la última copia que lleva dentro `index.html`.
+y se recarga sola de madrugada, solo si en ese momento hay conexión (si no, seguiría en blanco). Solo tiene en marcha la diapositiva visible: nunca dos vídeos a la vez. Si no hay conexión, sigue con la última copia que lleva dentro `index.html`.
 
 ## Reglas
 
