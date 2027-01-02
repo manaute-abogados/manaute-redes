@@ -1,45 +1,45 @@
 {
  "fuente": "AEMET",
- "actualizado": "2026-12-31T20:58",
+ "actualizado": "2027-01-02T10:56",
  "hoy": {
   "temp": 10,
-  "estado": "Despejado",
-  "icono": "luna",
-  "max": 16,
-  "min": 5
+  "estado": "Cubierto",
+  "icono": "nubes",
+  "max": 17,
+  "min": 6
  },
  "dias": [
   {
-   "dia": "Viernes",
-   "estado": "Despejado",
-   "icono": "sol",
-   "max": 15,
-   "min": 2,
-   "lluvia": 0
-  },
-  {
-   "dia": "Sábado",
-   "estado": "Cubierto con lluvia escasa",
-   "icono": "lluvia",
-   "max": 17,
-   "min": 5,
-   "lluvia": 80
-  },
-  {
    "dia": "Domingo",
-   "estado": "Intervalos nubosos con lluvia escasa",
-   "icono": "lluvia",
-   "max": 19,
-   "min": 11,
-   "lluvia": 55
+   "estado": "Nuboso",
+   "icono": "nubes",
+   "max": 18,
+   "min": 10,
+   "lluvia": 15
   },
   {
    "dia": "Lunes",
    "estado": "Muy nuboso",
    "icono": "nubes",
-   "max": 22,
-   "min": 11,
-   "lluvia": 20
+   "max": 20,
+   "min": 10,
+   "lluvia": 30
+  },
+  {
+   "dia": "Martes",
+   "estado": "Despejado",
+   "icono": "sol",
+   "max": 19,
+   "min": 7,
+   "lluvia": 0
+  },
+  {
+   "dia": "Miércoles",
+   "estado": "Poco nuboso",
+   "icono": "sol-nubes",
+   "max": 20,
+   "min": 6,
+   "lluvia": 0
   }
  ]
 }
